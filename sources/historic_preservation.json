@@ -1,0 +1,1035 @@
+{
+  "endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+  "format_version": 1,
+  "integrity": {
+    "count_only": 113,
+    "final_count_only": 113,
+    "id_only": 113,
+    "object_id_field": "OBJECTID",
+    "page_size": 200,
+    "paginated_feature_count": 113,
+    "passed": true
+  },
+  "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+  "rows": [
+    {
+      "properties_json": "{\"OBJECTID\":1,\"RECORDID\":\"ARC-26-0000480\",\"ADDRESS\":\"811 S Orleans Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274199000,\"LASTUPDATE\":1795274199000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02H2E&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "1",
+      "source_record_id": "ARC-26-0000480"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":10,\"RECORDID\":\"ARC-23-0000202\",\"ADDRESS\":\"505 E Palm Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"10/02/2023\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=00EWJ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "10",
+      "source_record_id": "ARC-23-0000202"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":100,\"RECORDID\":\"ARC-27-0000036\",\"ADDRESS\":\"901 Bayshore Blvd\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02UB4&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "100",
+      "source_record_id": "ARC-27-0000036"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":101,\"RECORDID\":\"ARC-27-0000028\",\"ADDRESS\":\"2712 N Morgan St\",\"UNIT\":\"A\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02TFK&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "101",
+      "source_record_id": "ARC-27-0000028"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":102,\"RECORDID\":\"ARC-27-0000027\",\"ADDRESS\":\"2712 N Morgan St\",\"UNIT\":\"A\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02TFI&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "102",
+      "source_record_id": "ARC-27-0000027"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":103,\"RECORDID\":\"ARC-27-0000019\",\"ADDRESS\":\"1409 S Albany Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02ROU&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "103",
+      "source_record_id": "ARC-27-0000019"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":104,\"RECORDID\":\"ARC-27-0000017\",\"ADDRESS\":\"811 S Orleans Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"01/04/2027\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02RGU&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "104",
+      "source_record_id": "ARC-27-0000017"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":105,\"RECORDID\":\"ARC-26-0000464\",\"ADDRESS\":\"901 S Willow Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02EKX&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "105",
+      "source_record_id": "ARC-26-0000464"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":106,\"RECORDID\":\"ARC-26-0000436\",\"ADDRESS\":\"207 E Ross Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"11/04/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=027MI&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "106",
+      "source_record_id": "ARC-26-0000436"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":107,\"RECORDID\":\"ARC-26-0000352\",\"ADDRESS\":\"401 W Kennedy Blvd\",\"UNIT\":\"F\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"11/04/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"University of Tampa\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01UYR&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "107",
+      "source_record_id": "ARC-26-0000352"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":108,\"RECORDID\":\"ARC-26-0000301\",\"ADDRESS\":\"2821 N Morgan St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"12/09/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00SCV&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "108",
+      "source_record_id": "ARC-26-0000301"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":109,\"RECORDID\":\"ARC-21-0000425\",\"ADDRESS\":\"1820 W Richardson Pl\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"11/01/2021\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=21CAP&capID2=00000&capID3=01UVY&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "109",
+      "source_record_id": "ARC-21-0000425"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":11,\"RECORDID\":\"ARC-22-0000178\",\"ADDRESS\":\"5509 N Miami Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"08/03/2022\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=22CAP&capID2=00000&capID3=007S1&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "11",
+      "source_record_id": "ARC-22-0000178"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":110,\"RECORDID\":\"BLC-24-0000170\",\"ADDRESS\":\"1820 E 7th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"11/19/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 1\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=01XGT&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "110",
+      "source_record_id": "BLC-24-0000170"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":111,\"RECORDID\":\"ARC-24-0000368\",\"ADDRESS\":\"1905 N Florida Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"09/09/2024\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=022RS&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "111",
+      "source_record_id": "ARC-24-0000368"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":112,\"RECORDID\":\"ARC-25-0000485\",\"ADDRESS\":\"2908 N Central Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=022ZT&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "112",
+      "source_record_id": "ARC-25-0000485"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":113,\"RECORDID\":\"BLC-24-0000056\",\"ADDRESS\":\"1301 N 22nd St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"08/27/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=002WO&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "113",
+      "source_record_id": "BLC-24-0000056"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":12,\"RECORDID\":\"ARC-22-0000009\",\"ADDRESS\":\"411 E Palm Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"01/03/2022\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=21CAP&capID2=00000&capID3=02IE6&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "12",
+      "source_record_id": "ARC-22-0000009"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":13,\"RECORDID\":\"ARC-22-0000224\",\"ADDRESS\":\"504 E Amelia Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"07/11/2022\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=22CAP&capID2=00000&capID3=00DLD&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "13",
+      "source_record_id": "ARC-22-0000224"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":14,\"RECORDID\":\"ARC-22-0000291\",\"ADDRESS\":\"808 S Boulevard\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"09/07/2022\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=22CAP&capID2=00000&capID3=00MFY&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "14",
+      "source_record_id": "ARC-22-0000291"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":15,\"RECORDID\":\"ARC-23-0000069\",\"ADDRESS\":\"410 E Forest Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"04/03/2023\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=22CAP&capID2=00000&capID3=02PI3&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "15",
+      "source_record_id": "ARC-23-0000069"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":16,\"RECORDID\":\"ARC-23-0000155\",\"ADDRESS\":\"612 S Willow Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=008C8&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "16",
+      "source_record_id": "ARC-23-0000155"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":17,\"RECORDID\":\"ARC-23-0000156\",\"ADDRESS\":\"5506 N Suwanee Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=008HT&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "17",
+      "source_record_id": "ARC-23-0000156"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":18,\"RECORDID\":\"ARC-23-0000161\",\"ADDRESS\":\"501 E Sparkman Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"03/04/2024\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=008N1&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "18",
+      "source_record_id": "ARC-23-0000161"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":19,\"RECORDID\":\"ARC-23-0000235\",\"ADDRESS\":\"830 S Willow Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"08/07/2023\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=00K1O&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "19",
+      "source_record_id": "ARC-23-0000235"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":2,\"RECORDID\":\"BLC-27-0000025\",\"ADDRESS\":\"1913 N Nebraska Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Open\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 1\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02ZGL&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "2",
+      "source_record_id": "BLC-27-0000025"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":20,\"RECORDID\":\"BLC-22-0000185\",\"ADDRESS\":\"1707 E 4th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"03/26/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=22CAP&capID2=00000&capID3=01UPM&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "20",
+      "source_record_id": "BLC-22-0000185"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":21,\"RECORDID\":\"BLC-23-0000191\",\"ADDRESS\":\"1601 E 7th Ave\",\"UNIT\":\"-1605\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"03/26/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 1\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=02GVX&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "21",
+      "source_record_id": "BLC-23-0000191"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":22,\"RECORDID\":\"BLC-24-0000014\",\"ADDRESS\":\"928 E 11th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"02/27/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=02L95&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "22",
+      "source_record_id": "BLC-24-0000014"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":23,\"RECORDID\":\"BLC-24-0000090\",\"ADDRESS\":\"2216 E 10th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"08/27/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=00H4W&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "23",
+      "source_record_id": "BLC-24-0000090"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":24,\"RECORDID\":\"BLC-24-0000121\",\"ADDRESS\":\"2205 E 3rd Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"08/27/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=00R7Q&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "24",
+      "source_record_id": "BLC-24-0000121"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":25,\"RECORDID\":\"BLC-24-0000141\",\"ADDRESS\":\"1023 E 17th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"10/22/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"East Tampa\",\"NEIGHBORHOOD\":\"VM Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=00W9T&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "25",
+      "source_record_id": "BLC-24-0000141"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":26,\"RECORDID\":\"BLC-24-0000219\",\"ADDRESS\":\"1701 E 2nd Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=02FQC&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "26",
+      "source_record_id": "BLC-24-0000219"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":27,\"RECORDID\":\"ARC-25-0000171\",\"ADDRESS\":\"800 S Packwood Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"05/05/2025\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=00A4J&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "27",
+      "source_record_id": "ARC-25-0000171"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":28,\"RECORDID\":\"ARC-25-0000272\",\"ADDRESS\":\"725 S Brevard Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"11/03/2025\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=00MT3&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "28",
+      "source_record_id": "ARC-25-0000272"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":29,\"RECORDID\":\"ARC-25-0000280\",\"ADDRESS\":\"504 E Giddens Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"12/01/2025\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=00NIK&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "29",
+      "source_record_id": "ARC-25-0000280"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":3,\"RECORDID\":\"BLC-26-0000197\",\"ADDRESS\":\"2712 E 12th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"11/17/2026\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02EV9&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "3",
+      "source_record_id": "BLC-26-0000197"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":30,\"RECORDID\":\"ARC-25-0000473\",\"ADDRESS\":\"307 E Idlewild Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"04/06/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=021M7&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "30",
+      "source_record_id": "ARC-25-0000473"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":31,\"RECORDID\":\"BLC-25-0000236\",\"ADDRESS\":\"1502 E 7th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 1\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=02E6S&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "31",
+      "source_record_id": "BLC-25-0000236"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":32,\"RECORDID\":\"ARC-26-0000022\",\"ADDRESS\":\"2809 N Central Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"02/02/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=02MVZ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "32",
+      "source_record_id": "ARC-26-0000022"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":33,\"RECORDID\":\"ARC-26-0000063\",\"ADDRESS\":\"5708 N Central Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=02SWN&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "33",
+      "source_record_id": "ARC-26-0000063"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":34,\"RECORDID\":\"ARC-26-0000093\",\"ADDRESS\":\"2708 N 18th St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"East Tampa\",\"NEIGHBORHOOD\":\"North Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=25CAP&capID2=00000&capID3=02Y2G&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "34",
+      "source_record_id": "ARC-26-0000093"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":35,\"RECORDID\":\"ARC-26-0000228\",\"ADDRESS\":\"1702 W Watrous Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00J59&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "35",
+      "source_record_id": "ARC-26-0000228"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":36,\"RECORDID\":\"BLC-26-0000115\",\"ADDRESS\":\"1402 N 15th St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"05/26/2026\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00K6N&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "36",
+      "source_record_id": "BLC-26-0000115"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":37,\"RECORDID\":\"BLC-26-0000117\",\"ADDRESS\":\"1419 E 4th Ave\",\"UNIT\":\"B\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"08/25/2026\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00K6W&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "37",
+      "source_record_id": "BLC-26-0000117"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":38,\"RECORDID\":\"ARC-26-0000252\",\"ADDRESS\":\"6006 N Suwanee Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00LVE&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "38",
+      "source_record_id": "ARC-26-0000252"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":39,\"RECORDID\":\"ARC-26-0000256\",\"ADDRESS\":\"5610 N Seminole Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00M10&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "39",
+      "source_record_id": "ARC-26-0000256"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":4,\"RECORDID\":\"BLC-26-0000196\",\"ADDRESS\":\"2710 E 12th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"10/27/2026\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02EUW&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "4",
+      "source_record_id": "BLC-26-0000196"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":40,\"RECORDID\":\"ARC-26-0000260\",\"ADDRESS\":\"710 S Edison Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00MDM&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "40",
+      "source_record_id": "ARC-26-0000260"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":41,\"RECORDID\":\"ARC-26-0000288\",\"ADDRESS\":\"407 E Palm Ave\",\"UNIT\":\"101\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00R0L&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "41",
+      "source_record_id": "ARC-26-0000288"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":42,\"RECORDID\":\"ARC-26-0000299\",\"ADDRESS\":\"310 E Oak Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"08/03/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00S94&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "42",
+      "source_record_id": "ARC-26-0000299"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":43,\"RECORDID\":\"ARC-26-0000336\",\"ADDRESS\":\"819 Bayshore Blvd\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00WWJ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "43",
+      "source_record_id": "ARC-26-0000336"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":44,\"RECORDID\":\"ARC-26-0000340\",\"ADDRESS\":\"1810 N Highland Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"08/05/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"Tampa Heights Riverfront\",\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01S5V&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "44",
+      "source_record_id": "ARC-26-0000340"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":45,\"RECORDID\":\"ARC-26-0000342\",\"ADDRESS\":\"851 E Zack St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"09/02/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"Downtown Core\",\"NEIGHBORHOOD\":\"Tampa Downtown Partnership\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01SKD&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "45",
+      "source_record_id": "ARC-26-0000342"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":46,\"RECORDID\":\"ARC-26-0000346\",\"ADDRESS\":\"1807 W Jetton Ave\",\"UNIT\":\"A\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"10/05/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01T79&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "46",
+      "source_record_id": "ARC-26-0000346"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":47,\"RECORDID\":\"ARCTAX-26-0000004\",\"ADDRESS\":\"909 S Dakota Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"09/02/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission Tax - Post Rehabilitation\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01VWG&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "47",
+      "source_record_id": "ARCTAX-26-0000004"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":48,\"RECORDID\":\"ARC-26-0000362\",\"ADDRESS\":\"2804 N Central Ct\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"10/07/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01WLV&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "48",
+      "source_record_id": "ARC-26-0000362"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":49,\"RECORDID\":\"ARC-26-0000367\",\"ADDRESS\":\"1107 S Fremont Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01XAN&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "49",
+      "source_record_id": "ARC-26-0000367"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":5,\"RECORDID\":\"ARC-26-0000449\",\"ADDRESS\":\"706 S Bungalow Ter\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"12/07/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02AGS&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "5",
+      "source_record_id": "ARC-26-0000449"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":50,\"RECORDID\":\"ARC-26-0000376\",\"ADDRESS\":\"311 E Palm Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01XNL&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "50",
+      "source_record_id": "ARC-26-0000376"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":51,\"RECORDID\":\"ARC-26-0000378\",\"ADDRESS\":\"719 S Boulevard\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01XR8&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "51",
+      "source_record_id": "ARC-26-0000378"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":52,\"RECORDID\":\"ARC-26-0000379\",\"ADDRESS\":\"5804 N Cherokee Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"10/05/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01XRS&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "52",
+      "source_record_id": "ARC-26-0000379"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":53,\"RECORDID\":\"ARC-26-0000380\",\"ADDRESS\":\"5808 N Cherokee Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"10/05/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01XRY&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "53",
+      "source_record_id": "ARC-26-0000380"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":54,\"RECORDID\":\"ARC-26-0000384\",\"ADDRESS\":\"1502 Nance Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"10/05/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01YKH&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "54",
+      "source_record_id": "ARC-26-0000384"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":55,\"RECORDID\":\"ARC-26-0000394\",\"ADDRESS\":\"401 E Hugh St\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=020LM&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "55",
+      "source_record_id": "ARC-26-0000394"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":56,\"RECORDID\":\"ARC-26-0000397\",\"ADDRESS\":\"5509 N Seminole Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02196&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "56",
+      "source_record_id": "ARC-26-0000397"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":57,\"RECORDID\":\"ARC-26-0000407\",\"ADDRESS\":\"1900 W Jetton Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=021XI&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "57",
+      "source_record_id": "ARC-26-0000407"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":58,\"RECORDID\":\"ARC-26-0000411\",\"ADDRESS\":\"1701 N Franklin St\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=022T1&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "58",
+      "source_record_id": "ARC-26-0000411"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":59,\"RECORDID\":\"ARC-26-0000426\",\"ADDRESS\":\"2103 W Watrous Ave\",\"UNIT\":\"1/2\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=0262S&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "59",
+      "source_record_id": "ARC-26-0000426"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":6,\"RECORDID\":\"ARC-26-0000236\",\"ADDRESS\":\"5604 N Branch Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00KPN&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "6",
+      "source_record_id": "ARC-26-0000236"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":60,\"RECORDID\":\"ARC-26-0000428\",\"ADDRESS\":\"2810 N Jefferson St\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=026HZ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "60",
+      "source_record_id": "ARC-26-0000428"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":61,\"RECORDID\":\"ARC-26-0000442\",\"ADDRESS\":\"522 N Howard Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"10/05/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"West Tampa\",\"NEIGHBORHOOD\":\"North Hyde Park\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=0295M&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "61",
+      "source_record_id": "ARC-26-0000442"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":62,\"RECORDID\":\"ARC-26-0000472\",\"ADDRESS\":\"823 Bayshore Blvd\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"11/02/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02G37&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "62",
+      "source_record_id": "ARC-26-0000472"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":63,\"RECORDID\":\"ARC-26-0000481\",\"ADDRESS\":\"2714 N Morgan St\",\"UNIT\":\"1/2\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"12/09/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02H6W&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "63",
+      "source_record_id": "ARC-26-0000481"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":64,\"RECORDID\":\"ARC-26-0000484\",\"ADDRESS\":\"2008 W Morrison Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"11/02/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02HHZ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "64",
+      "source_record_id": "ARC-26-0000484"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":65,\"RECORDID\":\"ARC-27-0000001\",\"ADDRESS\":\"1806 W Bristol Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02N5Y&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "65",
+      "source_record_id": "ARC-27-0000001"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":66,\"RECORDID\":\"ARC-27-0000002\",\"ADDRESS\":\"1021 W Swann Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02OBW&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "66",
+      "source_record_id": "ARC-27-0000002"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":67,\"RECORDID\":\"ARC-27-0000007\",\"ADDRESS\":\"708 S Brevard Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Spanishtown Creek\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02PLQ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "67",
+      "source_record_id": "ARC-27-0000007"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":68,\"RECORDID\":\"ARC-27-0000020\",\"ADDRESS\":\"220 E Madison St\",\"UNIT\":\"FS\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"Downtown Non Core\",\"NEIGHBORHOOD\":\"Downtown River Arts\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02RV0&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "68",
+      "source_record_id": "ARC-27-0000020"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":69,\"RECORDID\":\"ARC-27-0000039\",\"ADDRESS\":\"2604 E Hanna Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Seminole Heights East\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02WCI&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "69",
+      "source_record_id": "ARC-27-0000039"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":7,\"RECORDID\":\"ARC-26-0000230\",\"ADDRESS\":\"4521 W Azeele St\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Beach Park\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00JWH&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "7",
+      "source_record_id": "ARC-26-0000230"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":70,\"RECORDID\":\"ARC-27-0000045\",\"ADDRESS\":\"710 S Boulevard\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02XNH&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "70",
+      "source_record_id": "ARC-27-0000045"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":71,\"RECORDID\":\"ARC-27-0000047\",\"ADDRESS\":\"5111 N Suwanee Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Open\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02YL1&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "71",
+      "source_record_id": "ARC-27-0000047"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":72,\"RECORDID\":\"ARC-27-0000048\",\"ADDRESS\":\"408 S Melville Ave\",\"UNIT\":\"A\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"South Howard\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02YMG&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "72",
+      "source_record_id": "ARC-27-0000048"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":73,\"RECORDID\":\"BLC-26-0000091\",\"ADDRESS\":\"2316 E 7th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Recommendation\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00E1P&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "73",
+      "source_record_id": "BLC-26-0000091"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":74,\"RECORDID\":\"BLC-26-0000126\",\"ADDRESS\":\"1929 E 7th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 1\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00OQ4&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "74",
+      "source_record_id": "BLC-26-0000126"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":75,\"RECORDID\":\"ARC-26-0000293\",\"ADDRESS\":\"210 W Beach Pl\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"09/02/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Recommendation\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Spanishtown Creek\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00RNB&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "75",
+      "source_record_id": "ARC-26-0000293"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":76,\"RECORDID\":\"BLC-26-0000132\",\"ADDRESS\":\"2905 N 11th St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"11/17/2026\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"East Tampa\",\"NEIGHBORHOOD\":\"VM Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00RUW&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "76",
+      "source_record_id": "BLC-26-0000132"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":77,\"RECORDID\":\"BLC-26-0000133\",\"ADDRESS\":\"1304 N 17th St\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00RYV&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "77",
+      "source_record_id": "BLC-26-0000133"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":78,\"RECORDID\":\"BLC-26-0000141\",\"ADDRESS\":\"1811 E 5th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00U7A&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "78",
+      "source_record_id": "BLC-26-0000141"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":79,\"RECORDID\":\"BLC-26-0000148\",\"ADDRESS\":\"1611 E 6th Ave\",\"UNIT\":\"U-1\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00VRQ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "79",
+      "source_record_id": "BLC-26-0000148"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":8,\"RECORDID\":\"BLC-24-0000147\",\"ADDRESS\":\"2318 E 12th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"08/27/2024\",\"TENTATIVETIME\":\"09:00\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=24CAP&capID2=00000&capID3=00X54&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "8",
+      "source_record_id": "BLC-24-0000147"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":80,\"RECORDID\":\"BLC-26-0000160\",\"ADDRESS\":\"930 E 11th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01VJQ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "80",
+      "source_record_id": "BLC-26-0000160"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":81,\"RECORDID\":\"BLC-26-0000172\",\"ADDRESS\":\"1701 E 5th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01ZR7&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "81",
+      "source_record_id": "BLC-26-0000172"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":82,\"RECORDID\":\"BLC-27-0000012\",\"ADDRESS\":\"1605 Waters Ct\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Central Park\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02TTD&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "82",
+      "source_record_id": "BLC-27-0000012"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":83,\"RECORDID\":\"BLC-27-0000017\",\"ADDRESS\":\"1710 Nuccio Pkwy\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Central Park\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02VHL&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "83",
+      "source_record_id": "BLC-27-0000017"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":84,\"RECORDID\":\"BLC-27-0000020\",\"ADDRESS\":\"2606 N 13th St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"East Tampa\",\"NEIGHBORHOOD\":\"VM Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02XCQ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "84",
+      "source_record_id": "BLC-27-0000020"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":85,\"RECORDID\":\"BLC-27-0000026\",\"ADDRESS\":\"2409 E 2nd Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Open\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02ZHH&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "85",
+      "source_record_id": "BLC-27-0000026"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":86,\"RECORDID\":\"BLC-27-0000027\",\"ADDRESS\":\"2005 E 5th Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02ZNY&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "86",
+      "source_record_id": "BLC-27-0000027"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":87,\"RECORDID\":\"HPC-27-0000004\",\"ADDRESS\":\"1401 S De Soto Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Open\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Historic Preservation - HPC\",\"MAPDOT\":\"Historic Preservation - HPC\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02ZOJ&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "87",
+      "source_record_id": "HPC-27-0000004"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":88,\"RECORDID\":\"BLC-27-0000024\",\"ADDRESS\":\"2009 N 22nd St\",\"UNIT\":\"\",\"APPSTATUS\":\"Open\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02Z91&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "88",
+      "source_record_id": "BLC-27-0000024"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":89,\"RECORDID\":\"BLC-27-0000023\",\"ADDRESS\":\"2409 E 2nd Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 2\",\"NEIGHBORHOOD\":\"Historic East Ybor and Gary\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02Z6R&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "89",
+      "source_record_id": "BLC-27-0000023"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":9,\"RECORDID\":\"ARC-23-0000311\",\"ADDRESS\":\"1902 N Howard Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"West Tampa\",\"NEIGHBORHOOD\":\"Old West Tampa\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=23CAP&capID2=00000&capID3=00V1T&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "9",
+      "source_record_id": "ARC-23-0000311"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":90,\"RECORDID\":\"BLC-27-0000013\",\"ADDRESS\":\"1526 N Nebraska Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Central Park\",\"NEIGHBORHOOD\":\"Encore\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02U31&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "90",
+      "source_record_id": "BLC-27-0000013"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":91,\"RECORDID\":\"ARC-26-0000361\",\"ADDRESS\":\"1350 S Howard Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"12/07/2026\",\"TENTATIVETIME\":\"17:30\",\"RECORDALIAS\":\"Architectural Review Commission - Recommendation\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=01WLD&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "91",
+      "source_record_id": "ARC-26-0000361"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":92,\"RECORDID\":\"ARC-26-0000300\",\"ADDRESS\":\"1701 N Florida Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Recommendation\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Tampa Heights\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00S9F&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "92",
+      "source_record_id": "ARC-26-0000300"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":93,\"RECORDID\":\"BLC-26-0000128\",\"ADDRESS\":\"1901 E 7th Ave\",\"UNIT\":\"-1903\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Barrio Latino Commission - Certificate of Appropriateness\",\"CRA\":\"Ybor City 1\",\"NEIGHBORHOOD\":\"Historic Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=00PNF&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "93",
+      "source_record_id": "BLC-26-0000128"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":94,\"RECORDID\":\"ARC-27-0000051\",\"ADDRESS\":\"2708 N 18th St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":\"East Tampa\",\"NEIGHBORHOOD\":\"North Ybor\",\"COUNCILDISTRICT\":\"5\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02YQG&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "94",
+      "source_record_id": "ARC-27-0000051"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":95,\"RECORDID\":\"ARC-27-0000050\",\"ADDRESS\":\"606 S Oregon Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Historic Hyde Park\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02YNL&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "95",
+      "source_record_id": "ARC-27-0000050"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":96,\"RECORDID\":\"ARC-27-0000049\",\"ADDRESS\":\"1209 Bayshore Blvd\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02YNK&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "96",
+      "source_record_id": "ARC-27-0000049"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":97,\"RECORDID\":\"ARC-27-0000046\",\"ADDRESS\":\"6110 N Suwanee Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Open\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Old Seminole Heights\",\"COUNCILDISTRICT\":\"6\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02YEH&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "97",
+      "source_record_id": "ARC-27-0000046"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":98,\"RECORDID\":\"ARC-27-0000043\",\"ADDRESS\":\"810 S Edison Ave\",\"UNIT\":\"\",\"APPSTATUS\":\"Awaiting Client Reply\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"Hyde Park Preservation\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02XBE&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "98",
+      "source_record_id": "ARC-27-0000043"
+    },
+    {
+      "properties_json": "{\"OBJECTID\":99,\"RECORDID\":\"ARC-27-0000042\",\"ADDRESS\":\"2111 W Cleveland St\",\"UNIT\":\"\",\"APPSTATUS\":\"In Process\",\"TEANTATIVEHEARING\":\"N/A\",\"TENTATIVETIME\":\"N/A\",\"RECORDALIAS\":\"Architectural Review Commission - Certificate of Appropriateness\",\"MAPDOT\":\"Architectural Review Commission\",\"CRA\":null,\"NEIGHBORHOOD\":\"South Howard\",\"COUNCILDISTRICT\":\"4\",\"CREATEDDATE\":1795274202000,\"LASTUPDATE\":1795274202000,\"URL\":\"https://aca-prod.accela.com/TAMPA/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26CAP&capID2=00000&capID3=02X0B&agencyCode=TAMPA\"}",
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00",
+      "source_endpoint": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Planning/MapServer/33",
+      "source_global_id": "",
+      "source_name": "historic_preservation",
+      "source_object_id": "99",
+      "source_record_id": "ARC-27-0000042"
+    }
+  ],
+  "rows_sha256": "b11f63dd5813961c1f6598abc1bb15ad390b5e01accbed8effda2f1fa08bf217",
+  "source": "historic_preservation"
+}
