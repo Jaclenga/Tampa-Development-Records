@@ -3,73 +3,72 @@
   "extract_type": "planned_events",
   "dataset_start_date": "2020-01-01",
   "records_excluded_before_dataset_start": 0,
-  "record_count": 144,
+  "record_count": 145,
   "first_event_month": "2026-11",
   "last_event_month": "2030-01",
   "month_count": 16,
   "months": [
     {
       "event_month": "2026-11",
-      "record_count": 10,
+      "record_count": 6,
       "source_counts": {
-        "capital_improvements": 7,
-        "capital_locations_line": 1,
-        "capital_locations_polygon": 2
+        "capital_improvements": 5,
+        "capital_locations_line": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 10
+        "capital_planned_start": 6
       },
       "path": "data/planned_events/2026-11.csv"
     },
     {
       "event_month": "2026-12",
-      "record_count": 14,
+      "record_count": 12,
       "source_counts": {
-        "capital_improvements": 9,
-        "capital_locations_line": 4,
+        "capital_improvements": 8,
+        "capital_locations_line": 3,
         "capital_locations_polygon": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 14
+        "capital_planned_start": 12
       },
       "path": "data/planned_events/2026-12.csv"
     },
     {
       "event_month": "2027-01",
-      "record_count": 25,
+      "record_count": 27,
       "source_counts": {
-        "capital_improvements": 15,
-        "capital_locations_line": 7,
+        "capital_improvements": 16,
+        "capital_locations_line": 8,
         "capital_locations_point": 2,
         "capital_locations_polygon": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 25
+        "capital_planned_start": 27
       },
       "path": "data/planned_events/2027-01.csv"
     },
     {
       "event_month": "2027-02",
-      "record_count": 13,
+      "record_count": 12,
       "source_counts": {
-        "capital_improvements": 11,
+        "capital_improvements": 10,
         "capital_locations_polygon": 2
       },
       "event_date_type_counts": {
-        "capital_planned_start": 13
+        "capital_planned_start": 12
       },
       "path": "data/planned_events/2027-02.csv"
     },
     {
       "event_month": "2027-03",
-      "record_count": 22,
+      "record_count": 26,
       "source_counts": {
-        "capital_improvements": 15,
-        "capital_locations_line": 6,
+        "capital_improvements": 17,
+        "capital_locations_line": 8,
         "capital_locations_polygon": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 22
+        "capital_planned_start": 26
       },
       "path": "data/planned_events/2027-03.csv"
     },
@@ -87,12 +86,13 @@
     },
     {
       "event_month": "2027-06",
-      "record_count": 2,
+      "record_count": 4,
       "source_counts": {
-        "capital_improvements": 2
+        "capital_improvements": 3,
+        "capital_locations_line": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 2
+        "capital_planned_start": 4
       },
       "path": "data/planned_events/2027-06.csv"
     },

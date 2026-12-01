@@ -1,0 +1,109 @@
+{
+  "snapshot_date": "2026-11-30",
+  "sources": {
+    "capital_improvements": {
+      "checkpoint_sha256": "6d7ba4f64e1681263590fc31a255176713805bb81c43e9cfcdeaf47263d4928a",
+      "collection_integrity": {
+        "count_only": 191,
+        "final_count_only": 191,
+        "id_only": 191,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 191,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:38+00:00"
+    },
+    "capital_locations_line": {
+      "checkpoint_sha256": "898d79dfdaeb6b3838a8de0bd639c602bc795a9a3fcf5cb7bc159213890a70b2",
+      "collection_integrity": {
+        "count_only": 98,
+        "final_count_only": 98,
+        "id_only": 98,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 98,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:44+00:00"
+    },
+    "capital_locations_point": {
+      "checkpoint_sha256": "5d496c54cba1cdfb633f66df2b448fbb64c3d5878c93902f52fa4b092f20a604",
+      "collection_integrity": {
+        "count_only": 58,
+        "final_count_only": 58,
+        "id_only": 58,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 58,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:41+00:00"
+    },
+    "capital_locations_polygon": {
+      "checkpoint_sha256": "f45f5bb4bc52829368ca95585e5de4574fe25d569de717f46acdd44703562e0c",
+      "collection_integrity": {
+        "count_only": 33,
+        "final_count_only": 33,
+        "id_only": 33,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 33,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:48+00:00"
+    },
+    "construction_inspections": {
+      "checkpoint_sha256": "672d38e376d0861f0a412bce9a8efaaea7aae484fa9504a8090c1d8d4e1025eb",
+      "collection_integrity": {
+        "count_only": 2573,
+        "final_count_only": 2573,
+        "id_only": 2573,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 2573,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:22+00:00"
+    },
+    "development_coordination": {
+      "checkpoint_sha256": "e199e2f1c4bac44622c161616294bbbf7d7c9d71613c79813c5e47a9047de8ce",
+      "collection_integrity": {
+        "count_only": 273,
+        "final_count_only": 273,
+        "id_only": 273,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 273,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:26+00:00"
+    },
+    "historic_preservation": {
+      "checkpoint_sha256": "0e98ae8b7a8f0ba4c2b7301e8d907a177611391b16bb3406f057923da0d19fc9",
+      "collection_integrity": {
+        "count_only": 113,
+        "final_count_only": 113,
+        "id_only": 113,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 113,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:34+00:00"
+    },
+    "single_family_permits": {
+      "checkpoint_sha256": "1d14501aff984b520f7bbe95d7739123f4e2166ce921fa63e96e63756bbd12c1",
+      "collection_integrity": {
+        "count_only": 1041,
+        "final_count_only": 1041,
+        "id_only": 1041,
+        "object_id_field": "OBJECTID",
+        "page_size": 200,
+        "paginated_feature_count": 1041,
+        "passed": true
+      },
+      "retrieved_at_utc": "2026-12-01T02:32:31+00:00"
+    }
+  }
+}

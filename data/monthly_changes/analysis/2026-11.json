@@ -1,0 +1,2357 @@
+{
+  "alerts": [
+    {
+      "affected_count": 130,
+      "alert_code": "high_publication_churn",
+      "explanation": "A large share of the source union entered or left the published result.",
+      "metric_name": "publication_churn",
+      "observed_value": 0.379009,
+      "prevents_aggregate_trend_interpretation": false,
+      "severity": "warning",
+      "source_id": "development_coordination",
+      "threshold": 0.3
+    },
+    {
+      "affected_count": 46,
+      "alert_code": "high_publication_churn",
+      "explanation": "A large share of the source union entered or left the published result.",
+      "metric_name": "publication_churn",
+      "observed_value": 0.326241,
+      "prevents_aggregate_trend_interpretation": false,
+      "severity": "warning",
+      "source_id": "historic_preservation",
+      "threshold": 0.3
+    },
+    {
+      "affected_count": 95,
+      "alert_code": "mass_field_refresh",
+      "explanation": "Field CREATEDDATE changed across most retained records, suggesting a systematic refresh.",
+      "metric_name": "affected_retained_rate",
+      "observed_value": 1.0,
+      "prevents_aggregate_trend_interpretation": false,
+      "severity": "warning",
+      "source_id": "historic_preservation",
+      "threshold": 0.75
+    },
+    {
+      "affected_count": 985,
+      "alert_code": "mass_field_refresh",
+      "explanation": "Field CREATEDDATE changed across most retained records, suggesting a systematic refresh.",
+      "metric_name": "affected_retained_rate",
+      "observed_value": 1.0,
+      "prevents_aggregate_trend_interpretation": false,
+      "severity": "warning",
+      "source_id": "single_family_permits",
+      "threshold": 0.75
+    },
+    {
+      "affected_count": 29,
+      "alert_code": "noncanonical_interval",
+      "explanation": "This interval is a baseline follow-up or manual observation, not a canonical month-end trend point.",
+      "metric_name": "canonical_monthly_comparison",
+      "observed_value": false,
+      "prevents_aggregate_trend_interpretation": true,
+      "severity": "warning",
+      "source_id": null,
+      "threshold": true
+    },
+    {
+      "affected_count": 3,
+      "alert_code": "notable_source_net_change",
+      "explanation": "Source count moved beyond the informational threshold.",
+      "metric_name": "percentage_delta",
+      "observed_value": -0.083333,
+      "prevents_aggregate_trend_interpretation": false,
+      "severity": "informational",
+      "source_id": "capital_locations_polygon",
+      "threshold": 0.05
+    }
+  ],
+  "collection_integrity": {
+    "passed": true,
+    "source_status": {},
+    "status": "inventory_reconciled"
+  },
+  "comparison": {
+    "canonical_monthly_comparison": false,
+    "comparison_id": "2026-11",
+    "comparison_kind": "manual_interval",
+    "comparison_month": "2026-11",
+    "generated_from": [
+      "data/snapshots/2026-11-01/metadata.json",
+      "data/snapshots/2026-11-30/metadata.json",
+      "data/monthly_changes/2026-11.csv",
+      "data/monthly_changes/2026-11.json"
+    ],
+    "interval_days": 29,
+    "raw_change_csv": "data/monthly_changes/2026-11.csv",
+    "raw_summary_json": "data/monthly_changes/2026-11.json",
+    "snapshot_from": "2026-11-01",
+    "snapshot_to": "2026-11-30"
+  },
+  "cost_changes": {
+    "aggregation_warning": "Amounts are source-level changes. Overlapping sources must not be summed as total Tampa investment.",
+    "events": [],
+    "summaries_by_source": []
+  },
+  "field_change_concentration": [
+    {
+      "affected_retained_rate": 0.021505,
+      "change_row_count": 4,
+      "changed_field": "DepPrjNum",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "SW270001",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "SW270002",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "SW270003",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "SW270004",
+          "old_value": "(blank)",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 4
+    },
+    {
+      "affected_retained_rate": 0.048387,
+      "change_row_count": 9,
+      "changed_field": "capital_phase",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "P5: Closeout",
+          "old_value": "P4: Construction",
+          "record_count": 4
+        },
+        {
+          "new_value": "P4: Construction",
+          "old_value": "P3: Procurement",
+          "record_count": 2
+        },
+        {
+          "new_value": "P3: Procurement",
+          "old_value": "P4: Construction",
+          "record_count": 2
+        },
+        {
+          "new_value": "P5: Closeout",
+          "old_value": "P3: Procurement",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "capital_project_phase_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 9
+    },
+    {
+      "affected_retained_rate": 0.026882,
+      "change_row_count": 5,
+      "changed_field": "description",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "The scope of work includes engineering design and specification for resilience and reliability improvements at four (4) stormwater pump stations across the City, Construction if the proposed improvements will be completed under a separate contract once the design phase has been completed.",
+          "old_value": "The scope of work includes engineering design and specification for resilience and reliability improvements at four (4) stormwater pump stations acrosss the City, Construction if the proposed improvements will be completed under a separate contract once the design phase has been completed",
+          "record_count": 2
+        },
+        {
+          "new_value": "The Elmer Pond area is located within the North Tampa Closed Basin and experiences recurring flooding due to limited stormwater drainage and storage capacity. The City is proposing improvements to increase stormwater storage capacity and reduce flooding in the surrounding area. The project includes expanding the existing Elmer Pond and constructing additional stormwater ponds on recently acquired properties adjacent to the existing pond. Additional improvements will include the installation of drainage pipes and construction of stormwater control structures to improve the collection, storage, and management of stormwater runoff. Once completed, these improvements are expected to provide additional stormwater storage capacity, improve drainage conditions, and help reduce the frequency and severity of flooding in the area",
+          "old_value": "Elmer pond area is located within the North Tampa Closed Basin. This area experiences frequent flooding due to an inadequate drainage system. The proposed project will alleviate the flooding in the area by expanding the existing pond on the recently acquired properties adjacent to the pond to provide additional stormwater storage capacity. The project includes property acquisition, sinkhole, restoration, ponds and control structures construction, existing pond expansion, and pipe installation.",
+          "record_count": 1
+        },
+        {
+          "new_value": "The scope of work includes engineering design and specification for resilience and reliability improvements at three (3) stormwater pump stations across the City, Construction if the proposed improvements will be completed under a separate contract once the design phase has been completed.",
+          "old_value": "The scope of work includes engineering design and specification for resilience and reliability improvements at three (3) stormwater pump stations acrosss the City, Construction if the proposed improvements will be completed under a separate contract once the design phase has been completed",
+          "record_count": 1
+        },
+        {
+          "new_value": "The scope of work includes engineering design and specification for resilience and reliability improvements at two (2) stormwater pump stations across the City, Construction if the proposed improvements will be completed under a separate contract once the design phase has been completed.",
+          "old_value": "The scope of work includes engineering design and specification for resilience and reliability improvements at two (2) stormwater pump stations acrosss the City, Construction if the proposed improvements will be completed under a separate contract once the design phase has been completed",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "description_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 5
+    },
+    {
+      "affected_retained_rate": 0.376344,
+      "change_row_count": 70,
+      "changed_field": "docpath",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "https://shstormwater.com/",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw250001",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw250003",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw40003",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw40004",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw40006",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw50004",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw50007",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw50019",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/sw50021",
+          "old_value": "(blank)",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 70
+    },
+    {
+      "affected_retained_rate": 0.010753,
+      "change_row_count": 2,
+      "changed_field": "fiscalyr",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "2026",
+          "old_value": "2026-27",
+          "record_count": 1
+        },
+        {
+          "new_value": "2028",
+          "old_value": "2027",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 2
+    },
+    {
+      "affected_retained_rate": 0.005376,
+      "change_row_count": 1,
+      "changed_field": "funded",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Yes",
+          "old_value": "No",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.053763,
+      "change_row_count": 10,
+      "changed_field": "planned_end",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1768626000000",
+          "old_value": "1767762000000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1793332800000",
+          "old_value": "1789617600000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1796061256000",
+          "old_value": "1791478456000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1801458000000",
+          "old_value": "1796014800000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1814381667000",
+          "old_value": "1796068467000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1811514798000",
+          "old_value": "1803828798000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1801630800000",
+          "old_value": "1812686400000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1835537909000",
+          "old_value": "1827675509000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1864560435000",
+          "old_value": "1843388835000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1848628800000",
+          "old_value": "1846036800000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "planned_date_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 10
+    },
+    {
+      "affected_retained_rate": 0.026882,
+      "change_row_count": 5,
+      "changed_field": "planned_start",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1798817591000",
+          "old_value": "1788273191000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1803930861000",
+          "old_value": "1788288861000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1811852826000",
+          "old_value": "1790857626000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1803915503000",
+          "old_value": "1797262703000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1793505600000",
+          "old_value": "1803272400000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "planned_date_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 5
+    },
+    {
+      "affected_retained_rate": 0.005376,
+      "change_row_count": 1,
+      "changed_field": "project_name",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "NTCB Mary's Sink Flooding Relief Project",
+          "old_value": "NTCB Elmer Pond Expansion",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "project_name_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.005376,
+      "change_row_count": 1,
+      "changed_field": "rationale",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "The Heights WM Improvement Project (Phase II) will improve the City of Tampa’s water distribution system by replacing the existing water mains. This project will replace the aging water mains in this area with new water mains, improving water pressure and water quality while reducing the number of service interruptions that might have been caused by main breaks or leakage.",
+          "old_value": "The Heights WM Improvent Projet (Phase II) will improve the City of Tampa’s water distribution system by replacing the existing water mains. This project will replace the aging water mains in this area with new water mains, improving water pressure and water quality while reducing the number of service interruptions that might have been caused by main breaks or leakage.",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.053763,
+      "change_row_count": 10,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Closeout",
+          "old_value": "Construction in Progress",
+          "record_count": 4
+        },
+        {
+          "new_value": "90% Design Completion",
+          "old_value": "60% Design Completion",
+          "record_count": 2
+        },
+        {
+          "new_value": "90% Design Completion",
+          "old_value": "30% Design Completion",
+          "record_count": 1
+        },
+        {
+          "new_value": "Consultant/Contractor Selection Process",
+          "old_value": "Construction in Progress",
+          "record_count": 1
+        },
+        {
+          "new_value": "Cancelled",
+          "old_value": "Consultant/Contractor Selection Process",
+          "record_count": 1
+        },
+        {
+          "new_value": "Construction in Progress",
+          "old_value": "Final Contract Review & Approval",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 186,
+      "semantic_change_category": "status_changed",
+      "source_id": "capital_improvements",
+      "unique_retained_identities_affected": 10
+    },
+    {
+      "affected_retained_rate": 0.010309,
+      "change_row_count": 1,
+      "changed_field": "MultiYear",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Yes",
+          "old_value": "No",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.103093,
+      "change_row_count": 10,
+      "changed_field": "ProjectSiteURL",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "https://www.tampa.gov/project/trans20187",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans20198",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans20134",
+          "old_value": "<a href=\"https://apps.tampagov.net/Directory_Lister/FileHandler.ashx?file=GIS%2f1000248.pdf\">1000248</a>",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans20014",
+          "old_value": "<a href=\"https://apps.tampagov.net/Directory_Lister/FileHandler.ashx?file=GIS%2f1000446.pdf\">1000446</a>",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans20079",
+          "old_value": "<a href=\"https://apps.tampagov.net/Directory_Lister/FileHandler.ashx?file=GIS%2f1002096 - TRANS20079.pdf\">1002096 - TRANS20079</a>",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans20048",
+          "old_value": "<a href=\"https://apps.tampagov.net/Directory_Lister/FileHandler.ashx?file=GIS%2fTRANS20048.pdf\">TRANS20048</a>",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans20133",
+          "old_value": "<a href=\"https://apps.tampagov.net/Directory_Lister/FileHandler.ashx?file=GIS%2fTRANS20133.pdf\">TRANS20133</a>",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans201761",
+          "old_value": "https://www.tampa.gov/project/trans20176.1",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans201762",
+          "old_value": "https://www.tampa.gov/project/trans20176.2",
+          "record_count": 1
+        },
+        {
+          "new_value": "https://www.tampa.gov/project/trans201763",
+          "old_value": "https://www.tampa.gov/project/trans20176.3",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 10
+    },
+    {
+      "affected_retained_rate": 0.329897,
+      "change_row_count": 32,
+      "changed_field": "RelatedProject",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "No",
+          "old_value": "(blank)",
+          "record_count": 24
+        },
+        {
+          "new_value": "Yes",
+          "old_value": "(blank)",
+          "record_count": 8
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 32
+    },
+    {
+      "affected_retained_rate": 0.030928,
+      "change_row_count": 3,
+      "changed_field": "capital_phase",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "P5: Closeout",
+          "old_value": "P4: Construction",
+          "record_count": 3
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "capital_project_phase_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 3
+    },
+    {
+      "affected_retained_rate": 0.020619,
+      "change_row_count": 2,
+      "changed_field": "fiscalyr",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "2027",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "2028",
+          "old_value": "2027",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 2
+    },
+    {
+      "affected_retained_rate": 0.010309,
+      "change_row_count": 1,
+      "changed_field": "funded",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Yes",
+          "old_value": "No",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.020619,
+      "change_row_count": 2,
+      "changed_field": "fundsource",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Yet to be Determined",
+          "old_value": "Multiple Funding",
+          "record_count": 1
+        },
+        {
+          "new_value": "Multiple Funding",
+          "old_value": "Yet to be Determined",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 2
+    },
+    {
+      "affected_retained_rate": 0.061856,
+      "change_row_count": 6,
+      "changed_field": "planned_end",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1793318400000",
+          "old_value": "1789603200000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1795996800000",
+          "old_value": "1791417600000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1814313600000",
+          "old_value": "1795996800000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1811462400000",
+          "old_value": "1803772800000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1835481600000",
+          "old_value": "1827619200000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1864512000000",
+          "old_value": "1843344000000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "planned_date_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 6
+    },
+    {
+      "affected_retained_rate": 0.041237,
+      "change_row_count": 4,
+      "changed_field": "planned_start",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1798761600000",
+          "old_value": "1788220800000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1803859200000",
+          "old_value": "1788220800000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1811808000000",
+          "old_value": "1790812800000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1803859200000",
+          "old_value": "1797206400000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "planned_date_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 4
+    },
+    {
+      "affected_retained_rate": 0.061856,
+      "change_row_count": 6,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Closeout",
+          "old_value": "Construction in Progress",
+          "record_count": 3
+        },
+        {
+          "new_value": "90% Design Completion",
+          "old_value": "(blank)",
+          "record_count": 1
+        },
+        {
+          "new_value": "90% Design Completion",
+          "old_value": "30% Design Completion",
+          "record_count": 1
+        },
+        {
+          "new_value": "90% Design Completion",
+          "old_value": "60% Design Completion",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 97,
+      "semantic_change_category": "status_changed",
+      "source_id": "capital_locations_line",
+      "unique_retained_identities_affected": 6
+    },
+    {
+      "affected_retained_rate": 0.018182,
+      "change_row_count": 1,
+      "changed_field": "capital_phase",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "P5: Closeout",
+          "old_value": "P4: Construction",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 55,
+      "semantic_change_category": "capital_project_phase_changed",
+      "source_id": "capital_locations_point",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.018182,
+      "change_row_count": 1,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Closeout",
+          "old_value": "Construction In Progress",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 55,
+      "semantic_change_category": "status_changed",
+      "source_id": "capital_locations_point",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.060606,
+      "change_row_count": 2,
+      "changed_field": "Shape__Area",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "232187.92952612875",
+          "old_value": "168385.08373819187",
+          "record_count": 1
+        },
+        {
+          "new_value": "37534.14060395752",
+          "old_value": "36548.575285956686",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 33,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_polygon",
+      "unique_retained_identities_affected": 2
+    },
+    {
+      "affected_retained_rate": 0.060606,
+      "change_row_count": 2,
+      "changed_field": "Shape__Length",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "3524.2617674502085",
+          "old_value": "2057.699810223843",
+          "record_count": 1
+        },
+        {
+          "new_value": "2155.3716773670812",
+          "old_value": "2205.779535147524",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 33,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "capital_locations_polygon",
+      "unique_retained_identities_affected": 2
+    },
+    {
+      "affected_retained_rate": 0.030303,
+      "change_row_count": 1,
+      "changed_field": "planned_end",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1848628800000",
+          "old_value": "1846036800000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 33,
+      "semantic_change_category": "planned_date_changed",
+      "source_id": "capital_locations_polygon",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.030303,
+      "change_row_count": 1,
+      "changed_field": "project_name",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "NTCB Mary's Sink Flooding Relief Project",
+          "old_value": "NTCB Elmer Pond Expansion",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 33,
+      "semantic_change_category": "project_name_changed",
+      "source_id": "capital_locations_polygon",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.000434,
+      "change_row_count": 1,
+      "changed_field": "ADDRESS",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "10407 N Dixon Ave",
+          "old_value": "10409 N Dixon Ave",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.000434,
+      "change_row_count": 1,
+      "changed_field": "OCCUPANCYCATEGORY",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "A-2 Assembly-Food & Drink. Restaurant. Night Club. Bar",
+          "old_value": "F-1 Factory Industrial-Moderate Hazard",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.000434,
+      "change_row_count": 1,
+      "changed_field": "OCCUPANCYTYPE",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Assembly",
+          "old_value": "Factory-Industrial",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.001302,
+      "change_row_count": 3,
+      "changed_field": "PRIVATEPROVIDER",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Yes",
+          "old_value": "No",
+          "record_count": 3
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 3
+    },
+    {
+      "affected_retained_rate": 0.005642,
+      "change_row_count": 13,
+      "changed_field": "description",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "PP null: \"*PRIVATE PROVIDER – INSPECTIONS ONLY* Master Site/Foundation/Shell/Complete - New Clubhouse Detailed description of work.\" The site and clubhouse is part of a new community (campus) comprising of five apartment buildings (the apartment buildings will be permitted separately) at 5709 Nor",
+          "old_value": "\"*PRIVATE PROVIDER – INSPECTIONS ONLY* Master Site/Foundation/Shell/Complete - New Clubhouse Detailed description of work.\" The site and clubhouse is part of a new community (campus) comprising of five apartment buildings (the apartment buildings will be permitted separately) at 5709 North 47th S",
+          "record_count": 1
+        },
+        {
+          "new_value": "REISSUE - * PRIVATE PROVIDER - PLAN REVIEW AND INSPECTIONS * NEW CONSTRUCTION OF A TWO STORY SFR - 4 Bedroom / 2.5 Bath / Garage Original Application Date 3/27/2026",
+          "old_value": "* PRIVATE PROVIDER - PLAN REVIEW AND INSPECTIONS * NEW CONSTRUCTION OF A TWO STORY SFR - 4 Bedroom / 2.5 Bath / Garage",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP null: *FEMA SFHA: LIMITED PRIVATE PROVIDER – PLAN REVIEW AND INSPECTIONS. CITY OF TAMPA WILL TAKE LEAD ON REVIEWS FOR ALL ITEMS UP TO THE REQUIRED DFE AND INSPECTIONS UP TO REQUIRED DFE AND UNTIL SUCH TIME APPROVAL FOR REQUIRED UNDER-CONSTRUCTION ELEVATION CERTIFICATE IS OBTAINED. NEW SFR - LO",
+          "old_value": "*FEMA SFHA: LIMITED PRIVATE PROVIDER – PLAN REVIEW AND INSPECTIONS. CITY OF TAMPA WILL TAKE LEAD ON REVIEWS FOR ALL ITEMS UP TO THE REQUIRED DFE AND INSPECTIONS UP TO REQUIRED DFE AND UNTIL SUCH TIME APPROVAL FOR REQUIRED UNDER-CONSTRUCTION ELEVATION CERTIFICATE IS OBTAINED. NEW SFR - LOT 1 - BLO",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP null: *FEMA SFHA: LIMITED PRIVATE PROVIDER – PLAN REVIEW ONLY. CITY OF TAMPA WILL TAKE LEAD ON REVIEWS FOR ALL ITEMS UP TO THE REQUIRED DFE.* New construction of a S frontage facing 2-level single family residence on Davis Islands in Tampa, Florida. Attached 2 Car Garage, Front and Rear P",
+          "old_value": "*FEMA SFHA: LIMITED PRIVATE PROVIDER – PLAN REVIEW ONLY. CITY OF TAMPA WILL TAKE LEAD ON REVIEWS FOR ALL ITEMS UP TO THE REQUIRED DFE.* New construction of a S frontage facing 2-level single family residence on Davis Islands in Tampa, Florida. Attached 2 Car Garage, Front and Rear Porch, Por",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP Plan Review & Inspections: *PRIVATE PROVIDER - PLAN REVIEW AND INSPECTIONS* THE SCOPE OF WORK CONSISTS OF DESIGN, PERMITTING AND CONSTRUCTION OF AN APPROXIMATELY 70 FEET WIDE BY 600 FEET LONG FABRIC COVERED STEEL STRUCTURE AND THE ANCILLARY SYSTEM FOR A WAREHOUSE.THE SPECIFIC PROJECT SCOPE INCLUD",
+          "old_value": "*PRIVATE PROVIDER - PLAN REVIEW AND INSPECTIONS* THE SCOPE OF WORK CONSISTS OF DESIGN, PERMITTING AND CONSTRUCTION OF AN APPROXIMATELY 70 FEET WIDE BY 600 FEET LONG FABRIC COVERED STEEL STRUCTURE AND THE ANCILLARY SYSTEM FOR A WAREHOUSE.THE SPECIFIC PROJECT SCOPE INCLUDES THE BUILDING SUPERSTRUCTURE",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP Inspections: Construction of a new 1sty single family residential dwelling: 2bed/2ba, porch",
+          "old_value": "Construction of a new 1sty single family residential dwelling: 2bed/2ba, porch",
+          "record_count": 1
+        },
+        {
+          "new_value": "Construction of a new 25’ × 25’ detached CMU garage on a reinforced concrete slab with engineered roof trusses, asphalt shingle roof, overhead garage door, service door, electrical, insulation, drywall finish, and additional concrete slabs. The scope of work includes upgrading electrical at the exis",
+          "old_value": "Construction of a new 25’ × 25’ detached CMU garage on a reinforced concrete slab with engineered roof trusses, asphalt shingle roof, overhead garage door, service door, electrical, insulation, drywall finish, and additional concrete slabs.",
+          "record_count": 1
+        },
+        {
+          "new_value": "Change of use. Congregate Care Facility, group care facility. Small Group Home (revision submitted to declare small group home)",
+          "old_value": "New single family home 1 story",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP Inspections: Phase 1 of phased project: Site and Foundation for a Multi-Family Apartment Building. Demolition to be performed under separate Commercial Demolition permit application to be applied for by demo contractor. Foundation for Building \"B\" only",
+          "old_value": "Phase 1 of phased project: Site and Foundation for a Multi-Family Apartment Building. Demolition to be performed under separate Commercial Demolition permit application to be applied for by demo contractor. Foundation for Building \"B\" only",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP Inspections: REACTIVATED - SCOPE OF WORK: EXISTING CONVENIENT STORE WITH MINOR ( REPLACE AND REPAIR INTERIOR DRYWALL .) A NEW ELECTRICAL, PLUMBING AND MECHANICAL : AND ALSO ADD NEW ELECTRICAL PANEL, HC RESTROOM Original Application Date 7/9/2024",
+          "old_value": "REACTIVATED - SCOPE OF WORK: EXISTING CONVENIENT STORE WITH MINOR ( REPLACE AND REPAIR INTERIOR DRYWALL .) A NEW ELECTRICAL, PLUMBING AND MECHANICAL : AND ALSO ADD NEW ELECTRICAL PANEL, HC RESTROOM Original Application Date 7/9/2024",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "description_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 13
+    },
+    {
+      "affected_retained_rate": 0.006944,
+      "change_row_count": 16,
+      "changed_field": "project_name",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "PP: New 2-Story SFR",
+          "old_value": "New 2-Story SFR",
+          "record_count": 2
+        },
+        {
+          "new_value": "PP: Change of Use/Occupancy - Tampa Bay Christian Academy: Suites 105 and 107",
+          "old_value": "Change of Use/Occupancy - Tampa Bay Christian Academy: Suites 105 and 107",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP: EARLY START - Interior Remodel: Pure Vida Miami",
+          "old_value": "EARLY START - Interior Remodel: Pure Vida Miami",
+          "record_count": 1
+        },
+        {
+          "new_value": "REISSUE - FEMA - Owner: Plumbing – Kitchen, Bathroom, Laundry, and Water Heater Systems",
+          "old_value": "FEMA - Owner: Plumbing – Kitchen, Bathroom, Laundry, and Water Heater Systems",
+          "record_count": 1
+        },
+        {
+          "new_value": "FEMA: PP: 3 stories, NEW SFR",
+          "old_value": "FEMA: PP 3 stories, NEW SFR",
+          "record_count": 1
+        },
+        {
+          "new_value": "FEMA: PP: New 3-Story",
+          "old_value": "FEMA: PP New 3-Story",
+          "record_count": 1
+        },
+        {
+          "new_value": "Fema: PP: New 2-Story SFR",
+          "old_value": "Fema: PP New 2-Story SFR",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP: Interior Remodel",
+          "old_value": "Interior Remodel",
+          "record_count": 1
+        },
+        {
+          "new_value": "PP: New 1Sty SFR",
+          "old_value": "New 1Sty SFR",
+          "record_count": 1
+        },
+        {
+          "new_value": "Change of use. Congregate Care Facility, group care facility. Small Group Home",
+          "old_value": "New SFR",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "project_name_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 16
+    },
+    {
+      "affected_retained_rate": 0.036458,
+      "change_row_count": 84,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Revision",
+          "old_value": "Issued",
+          "record_count": 64
+        },
+        {
+          "new_value": "Issued",
+          "old_value": "Revision",
+          "record_count": 20
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 2304,
+      "semantic_change_category": "status_changed",
+      "source_id": "construction_inspections",
+      "unique_retained_identities_affected": 84
+    },
+    {
+      "affected_retained_rate": 0.150235,
+      "change_row_count": 32,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "In Process",
+          "old_value": "Awaiting Client Reply",
+          "record_count": 13
+        },
+        {
+          "new_value": "Awaiting Client Reply",
+          "old_value": "In Process",
+          "record_count": 9
+        },
+        {
+          "new_value": "In Process",
+          "old_value": "Open",
+          "record_count": 6
+        },
+        {
+          "new_value": "Awaiting Client Reply",
+          "old_value": "Open",
+          "record_count": 3
+        },
+        {
+          "new_value": "Open",
+          "old_value": "Awaiting Client Reply",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 213,
+      "semantic_change_category": "status_changed",
+      "source_id": "development_coordination",
+      "unique_retained_identities_affected": 32
+    },
+    {
+      "affected_retained_rate": 1.0,
+      "change_row_count": 95,
+      "changed_field": "CREATEDDATE",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1795274202000",
+          "old_value": "1793456203000",
+          "record_count": 94
+        },
+        {
+          "new_value": "1795274199000",
+          "old_value": "1793456203000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": true,
+      "retained_record_denominator": 95,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "historic_preservation",
+      "unique_retained_identities_affected": 95
+    },
+    {
+      "affected_retained_rate": 0.042105,
+      "change_row_count": 4,
+      "changed_field": "TEANTATIVEHEARING",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "11/17/2026",
+          "old_value": "08/25/2026",
+          "record_count": 1
+        },
+        {
+          "new_value": "11/17/2026",
+          "old_value": "10/27/2026",
+          "record_count": 1
+        },
+        {
+          "new_value": "12/09/2026",
+          "old_value": "11/04/2026",
+          "record_count": 1
+        },
+        {
+          "new_value": "01/04/2027",
+          "old_value": "N/A",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 95,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "historic_preservation",
+      "unique_retained_identities_affected": 4
+    },
+    {
+      "affected_retained_rate": 0.010526,
+      "change_row_count": 1,
+      "changed_field": "TENTATIVETIME",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "17:30",
+          "old_value": "N/A",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 95,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "historic_preservation",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 0.073684,
+      "change_row_count": 7,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "In Process",
+          "old_value": "Awaiting Client Reply",
+          "record_count": 4
+        },
+        {
+          "new_value": "Awaiting Client Reply",
+          "old_value": "In Process",
+          "record_count": 2
+        },
+        {
+          "new_value": "Awaiting Client Reply",
+          "old_value": "Open",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 95,
+      "semantic_change_category": "status_changed",
+      "source_id": "historic_preservation",
+      "unique_retained_identities_affected": 7
+    },
+    {
+      "affected_retained_rate": 0.001015,
+      "change_row_count": 1,
+      "changed_field": "ADDRESS",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "10407 N Dixon Ave",
+          "old_value": "10409 N Dixon Ave",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 985,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "single_family_permits",
+      "unique_retained_identities_affected": 1
+    },
+    {
+      "affected_retained_rate": 1.0,
+      "change_row_count": 985,
+      "changed_field": "CREATEDDATE",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1795268604000",
+          "old_value": "1793450599000",
+          "record_count": 515
+        },
+        {
+          "new_value": "1795268603000",
+          "old_value": "1793450600000",
+          "record_count": 242
+        },
+        {
+          "new_value": "1795268604000",
+          "old_value": "1793450600000",
+          "record_count": 217
+        },
+        {
+          "new_value": "1795268603000",
+          "old_value": "1793450599000",
+          "record_count": 9
+        },
+        {
+          "new_value": "1795268604000",
+          "old_value": "1793450596000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1795268601000",
+          "old_value": "1793450599000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": true,
+      "retained_record_denominator": 985,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "single_family_permits",
+      "unique_retained_identities_affected": 985
+    },
+    {
+      "affected_retained_rate": 0.005076,
+      "change_row_count": 5,
+      "changed_field": "TASK_DUE_DATE",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1794873600000",
+          "old_value": "1750032000000",
+          "record_count": 2
+        },
+        {
+          "new_value": "1795478400000",
+          "old_value": "1717027200000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1793836800000",
+          "old_value": "1732233600000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1794960000000",
+          "old_value": "1739750400000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 985,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "single_family_permits",
+      "unique_retained_identities_affected": 5
+    },
+    {
+      "affected_retained_rate": 0.004061,
+      "change_row_count": 4,
+      "changed_field": "TASK_STATUS_DATE",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "1794441600000",
+          "old_value": "1769385600000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1794441600000",
+          "old_value": "1776384000000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1793750400000",
+          "old_value": "1789430400000",
+          "record_count": 1
+        },
+        {
+          "new_value": "1793750400000",
+          "old_value": "1792713600000",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 985,
+      "semantic_change_category": "other_field_changed",
+      "source_id": "single_family_permits",
+      "unique_retained_identities_affected": 4
+    },
+    {
+      "affected_retained_rate": 0.034518,
+      "change_row_count": 34,
+      "changed_field": "status",
+      "common_old_to_new_patterns": [
+        {
+          "new_value": "Revision | Issued",
+          "old_value": "Issued | Issued",
+          "record_count": 27
+        },
+        {
+          "new_value": "Issued | Issued",
+          "old_value": "Revision | Issued",
+          "record_count": 6
+        },
+        {
+          "new_value": "Issued | Issued",
+          "old_value": "Issued | Awaiting Client Reply",
+          "record_count": 1
+        }
+      ],
+      "mass_refresh_warning": false,
+      "retained_record_denominator": 985,
+      "semantic_change_category": "status_changed",
+      "source_id": "single_family_permits",
+      "unique_retained_identities_affected": 34
+    }
+  ],
+  "identity_quality": {
+    "blank_native_ids_after": 13,
+    "blank_native_ids_before": 14,
+    "blank_source_links": 0,
+    "duplicate_canonical_identities_after": 0,
+    "duplicate_canonical_identities_before": 0,
+    "duplicate_native_id_groups_after": 56,
+    "duplicate_native_id_groups_before": 55,
+    "duplicate_native_id_records_after": 132,
+    "duplicate_native_id_records_before": 131,
+    "malformed_source_links": 0,
+    "missing_record_identities": 0,
+    "native_ids_with_multiple_canonical_identities": [
+      {
+        "canonical_identity_count": 2,
+        "source_id": "capital_improvements",
+        "source_record_id": "1001541"
+      },
+      {
+        "canonical_identity_count": 3,
+        "source_id": "capital_improvements",
+        "source_record_id": "1001955"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "capital_improvements",
+        "source_record_id": "1002148"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "capital_improvements",
+        "source_record_id": "1002806"
+      },
+      {
+        "canonical_identity_count": 2,
+        "source_id": "capital_improvements",
+        "source_record_id": "1002811"
+      },
+      {
+        "canonical_identity_count": 2,
+        "source_id": "construction_inspections",
+        "source_record_id": "BDE-27-0445912"
+      },
+      {
+        "canonical_identity_count": 6,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-07-0296593"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-21-0481073"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0489693"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0489694"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0489695"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0489696"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0489697"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0491715"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-22-0491779"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-23-0496943"
+      },
+      {
+        "canonical_identity_count": 8,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-23-0498793"
+      },
+      {
+        "canonical_identity_count": 6,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-23-0500451"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-24-0505542"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-24-0505948"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-25-0518096"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0520904"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0521692"
+      },
+      {
+        "canonical_identity_count": 6,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522026"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522346"
+      },
+      {
+        "canonical_identity_count": 6,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522410"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522411"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522412"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522413"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522414"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522415"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522416"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522417"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522418"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522419"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522420"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522422"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522424"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522425"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522426"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522427"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0522428"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0523439"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0524089"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0525558"
+      },
+      {
+        "canonical_identity_count": 4,
+        "source_id": "construction_inspections",
+        "source_record_id": "BLD-26-0525559"
+      }
+    ]
+  },
+  "interpretation": "This analysis measures source-publication behavior, not verified physical development outcomes.",
+  "overall": {
+    "absolute_net_change": -56,
+    "change_type_counts": {
+      "capital_project_phase_changed": 13,
+      "description_changed": 18,
+      "new_record": 412,
+      "other_field_changed": 1192,
+      "planned_date_changed": 18,
+      "project_name_changed": 18,
+      "record_disappeared": 468,
+      "status_changed": 174
+    },
+    "count_after": 4380,
+    "count_before": 4436,
+    "denominators": {
+      "disappearance_rate": "count_before",
+      "percentage_net_change": "count_before",
+      "publication_churn": "union_size",
+      "retention_rate": "count_before"
+    },
+    "disappearance_rate": 0.1055,
+    "disappeared_records": 468,
+    "excluding_critical_sources": null,
+    "new_records": 412,
+    "percentage_net_change": -0.012624,
+    "publication_churn": 0.181518,
+    "retained_records": 3968,
+    "retention_rate": 0.8945,
+    "semantic_change_category_counts": {
+      "expected_completion_changed": 17,
+      "permit_issued": 54,
+      "planning_application_added": 60
+    },
+    "total_change_rows": 2313,
+    "union_size": 4848,
+    "unique_changed_record_identities": 2211
+  },
+  "overall_status": "review",
+  "phase_transitions": [
+    {
+      "new_value": "P4: Construction",
+      "old_value": "P3: Procurement",
+      "source_id": "capital_improvements",
+      "unique_record_count": 2
+    },
+    {
+      "new_value": "P5: Closeout",
+      "old_value": "P3: Procurement",
+      "source_id": "capital_improvements",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "P3: Procurement",
+      "old_value": "P4: Construction",
+      "source_id": "capital_improvements",
+      "unique_record_count": 2
+    },
+    {
+      "new_value": "P5: Closeout",
+      "old_value": "P4: Construction",
+      "source_id": "capital_improvements",
+      "unique_record_count": 4
+    },
+    {
+      "new_value": "P5: Closeout",
+      "old_value": "P4: Construction",
+      "source_id": "capital_locations_line",
+      "unique_record_count": 3
+    },
+    {
+      "new_value": "P5: Closeout",
+      "old_value": "P4: Construction",
+      "source_id": "capital_locations_point",
+      "unique_record_count": 1
+    }
+  ],
+  "planned_date_changes": {
+    "events": [
+      {
+        "classification": "moved_later",
+        "day_difference": 53,
+        "field": "planned_end",
+        "new_normalized": "2026-11-30",
+        "new_raw": "1796061256000",
+        "old_normalized": "2026-10-08",
+        "old_raw": "1791478456000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|GLOBALID|{1835E86F-0335-44E3-8803-54E051EC52E9}",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 10,
+        "field": "planned_end",
+        "new_normalized": "2026-01-17",
+        "new_raw": "1768626000000",
+        "old_normalized": "2026-01-07",
+        "old_raw": "1767762000000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1001531",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 63,
+        "field": "planned_end",
+        "new_normalized": "2027-02-01",
+        "new_raw": "1801458000000",
+        "old_normalized": "2026-11-30",
+        "old_raw": "1796014800000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1001585",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_earlier",
+        "day_difference": -128,
+        "field": "planned_end",
+        "new_normalized": "2027-02-03",
+        "new_raw": "1801630800000",
+        "old_normalized": "2027-06-11",
+        "old_raw": "1812686400000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002096",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 212,
+        "field": "planned_end",
+        "new_normalized": "2027-06-30",
+        "new_raw": "1814381667000",
+        "old_normalized": "2026-11-30",
+        "old_raw": "1796068467000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002148|GLOBALID|{BDA93169-0527-4E50-A40F-920FBDE24E98}",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 91,
+        "field": "planned_end",
+        "new_normalized": "2028-03-01",
+        "new_raw": "1835537909000",
+        "old_normalized": "2027-12-01",
+        "old_raw": "1827675509000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002163|GLOBALID|{D5FC45CE-AC30-417D-B202-DD5C91144AA8}",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 89,
+        "field": "planned_end",
+        "new_normalized": "2027-05-28",
+        "new_raw": "1811514798000",
+        "old_normalized": "2027-02-28",
+        "old_raw": "1803828798000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002350",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 245,
+        "field": "planned_end",
+        "new_normalized": "2029-01-31",
+        "new_raw": "1864560435000",
+        "old_normalized": "2028-05-31",
+        "old_raw": "1843388835000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002445",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 43,
+        "field": "planned_end",
+        "new_normalized": "2026-10-30",
+        "new_raw": "1793332800000",
+        "old_normalized": "2026-09-17",
+        "old_raw": "1789617600000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002587",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 30,
+        "field": "planned_end",
+        "new_normalized": "2028-07-31",
+        "new_raw": "1848628800000",
+        "old_normalized": "2028-07-01",
+        "old_raw": "1846036800000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|SW50021",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_earlier",
+        "day_difference": -113,
+        "field": "planned_start",
+        "new_normalized": "2026-11-01",
+        "new_raw": "1793505600000",
+        "old_normalized": "2027-02-22",
+        "old_raw": "1803272400000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1001955|GLOBALID|{9CD197F2-7D2B-4EFF-99E8-07372461319A}",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 181,
+        "field": "planned_start",
+        "new_normalized": "2027-03-01",
+        "new_raw": "1803930861000",
+        "old_normalized": "2026-09-01",
+        "old_raw": "1788288861000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002148|GLOBALID|{BDA93169-0527-4E50-A40F-920FBDE24E98}",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 77,
+        "field": "planned_start",
+        "new_normalized": "2027-03-01",
+        "new_raw": "1803915503000",
+        "old_normalized": "2026-12-14",
+        "old_raw": "1797262703000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002163|GLOBALID|{D5FC45CE-AC30-417D-B202-DD5C91144AA8}",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 122,
+        "field": "planned_start",
+        "new_normalized": "2027-01-01",
+        "new_raw": "1798817591000",
+        "old_normalized": "2026-09-01",
+        "old_raw": "1788273191000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002350",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 243,
+        "field": "planned_start",
+        "new_normalized": "2027-06-01",
+        "new_raw": "1811852826000",
+        "old_normalized": "2026-10-01",
+        "old_raw": "1790857626000",
+        "record_identity": "CAPITAL_IMPROVEMENTS|NATIVE|1002445",
+        "source_id": "capital_improvements"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 43,
+        "field": "planned_end",
+        "new_normalized": "2026-10-30",
+        "new_raw": "1793318400000",
+        "old_normalized": "2026-09-17",
+        "old_raw": "1789603200000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20033",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 245,
+        "field": "planned_end",
+        "new_normalized": "2029-01-31",
+        "new_raw": "1864512000000",
+        "old_normalized": "2028-05-31",
+        "old_raw": "1843344000000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20091",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 212,
+        "field": "planned_end",
+        "new_normalized": "2027-06-30",
+        "new_raw": "1814313600000",
+        "old_normalized": "2026-11-30",
+        "old_raw": "1795996800000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20148",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 89,
+        "field": "planned_end",
+        "new_normalized": "2027-05-28",
+        "new_raw": "1811462400000",
+        "old_normalized": "2027-02-28",
+        "old_raw": "1803772800000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20177.2",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 53,
+        "field": "planned_end",
+        "new_normalized": "2026-11-30",
+        "new_raw": "1795996800000",
+        "old_normalized": "2026-10-08",
+        "old_raw": "1791417600000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20187",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 91,
+        "field": "planned_end",
+        "new_normalized": "2028-03-01",
+        "new_raw": "1835481600000",
+        "old_normalized": "2027-12-01",
+        "old_raw": "1827619200000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20191",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 243,
+        "field": "planned_start",
+        "new_normalized": "2027-06-01",
+        "new_raw": "1811808000000",
+        "old_normalized": "2026-10-01",
+        "old_raw": "1790812800000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20091",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 181,
+        "field": "planned_start",
+        "new_normalized": "2027-03-01",
+        "new_raw": "1803859200000",
+        "old_normalized": "2026-09-01",
+        "old_raw": "1788220800000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20148",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 122,
+        "field": "planned_start",
+        "new_normalized": "2027-01-01",
+        "new_raw": "1798761600000",
+        "old_normalized": "2026-09-01",
+        "old_raw": "1788220800000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20177.2",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 77,
+        "field": "planned_start",
+        "new_normalized": "2027-03-01",
+        "new_raw": "1803859200000",
+        "old_normalized": "2026-12-14",
+        "old_raw": "1797206400000",
+        "record_identity": "CAPITAL_LOCATIONS_LINE|NATIVE|TRANS20191",
+        "source_id": "capital_locations_line"
+      },
+      {
+        "classification": "moved_later",
+        "day_difference": 30,
+        "field": "planned_end",
+        "new_normalized": "2028-07-31",
+        "new_raw": "1848628800000",
+        "old_normalized": "2028-07-01",
+        "old_raw": "1846036800000",
+        "record_identity": "CAPITAL_LOCATIONS_POLYGON|NATIVE|SW50021",
+        "source_id": "capital_locations_polygon"
+      }
+    ],
+    "summaries_by_source": [
+      {
+        "change_count": 10,
+        "classification_counts": {
+          "moved_earlier": 1,
+          "moved_later": 9
+        },
+        "field": "planned_end",
+        "maximum_day_difference": 245.0,
+        "median_day_difference": 58.0,
+        "minimum_day_difference": -128.0,
+        "source_id": "capital_improvements"
+      },
+      {
+        "change_count": 5,
+        "classification_counts": {
+          "moved_earlier": 1,
+          "moved_later": 4
+        },
+        "field": "planned_start",
+        "maximum_day_difference": 243.0,
+        "median_day_difference": 122.0,
+        "minimum_day_difference": -113.0,
+        "source_id": "capital_improvements"
+      },
+      {
+        "change_count": 6,
+        "classification_counts": {
+          "moved_later": 6
+        },
+        "field": "planned_end",
+        "maximum_day_difference": 245.0,
+        "median_day_difference": 90.0,
+        "minimum_day_difference": 43.0,
+        "source_id": "capital_locations_line"
+      },
+      {
+        "change_count": 4,
+        "classification_counts": {
+          "moved_later": 4
+        },
+        "field": "planned_start",
+        "maximum_day_difference": 243.0,
+        "median_day_difference": 151.5,
+        "minimum_day_difference": 77.0,
+        "source_id": "capital_locations_line"
+      },
+      {
+        "change_count": 1,
+        "classification_counts": {
+          "moved_later": 1
+        },
+        "field": "planned_end",
+        "maximum_day_difference": 30.0,
+        "median_day_difference": 30.0,
+        "minimum_day_difference": 30.0,
+        "source_id": "capital_locations_polygon"
+      }
+    ]
+  },
+  "schema_version": "1.0.0",
+  "source_health": [
+    {
+      "absolute_delta": -4,
+      "after_count": 191,
+      "alert_level": "healthy",
+      "alert_reasons": [],
+      "before_count": 195,
+      "changed_identity_rate": 0.445,
+      "disappearance_rate": 0.046154,
+      "disappeared_records": 9,
+      "field_change_row_count": 109,
+      "new_records": 5,
+      "percentage_delta": -0.020513,
+      "publication_churn": 0.07,
+      "retained_records": 186,
+      "retention_rate": 0.953846,
+      "source_id": "capital_improvements",
+      "union_size": 200,
+      "unique_changed_identities": 89
+    },
+    {
+      "absolute_delta": -3,
+      "after_count": 98,
+      "alert_level": "healthy",
+      "alert_reasons": [],
+      "before_count": 101,
+      "changed_identity_rate": 0.392157,
+      "disappearance_rate": 0.039604,
+      "disappeared_records": 4,
+      "field_change_row_count": 47,
+      "new_records": 1,
+      "percentage_delta": -0.029703,
+      "publication_churn": 0.04902,
+      "retained_records": 97,
+      "retention_rate": 0.960396,
+      "source_id": "capital_locations_line",
+      "union_size": 102,
+      "unique_changed_identities": 40
+    },
+    {
+      "absolute_delta": 2,
+      "after_count": 58,
+      "alert_level": "healthy",
+      "alert_reasons": [],
+      "before_count": 56,
+      "changed_identity_rate": 0.084746,
+      "disappearance_rate": 0.017857,
+      "disappeared_records": 1,
+      "field_change_row_count": 2,
+      "new_records": 3,
+      "percentage_delta": 0.035714,
+      "publication_churn": 0.067797,
+      "retained_records": 55,
+      "retention_rate": 0.982143,
+      "source_id": "capital_locations_point",
+      "union_size": 59,
+      "unique_changed_identities": 5
+    },
+    {
+      "absolute_delta": -3,
+      "after_count": 33,
+      "alert_level": "healthy",
+      "alert_reasons": [
+        "notable_source_net_change"
+      ],
+      "before_count": 36,
+      "changed_identity_rate": 0.138889,
+      "disappearance_rate": 0.083333,
+      "disappeared_records": 3,
+      "field_change_row_count": 4,
+      "new_records": 0,
+      "percentage_delta": -0.083333,
+      "publication_churn": 0.083333,
+      "retained_records": 33,
+      "retention_rate": 0.916667,
+      "source_id": "capital_locations_polygon",
+      "union_size": 36,
+      "unique_changed_identities": 5
+    },
+    {
+      "absolute_delta": -31,
+      "after_count": 2573,
+      "alert_level": "healthy",
+      "alert_reasons": [],
+      "before_count": 2604,
+      "changed_identity_rate": 0.234946,
+      "disappearance_rate": 0.115207,
+      "disappeared_records": 300,
+      "field_change_row_count": 118,
+      "new_records": 269,
+      "percentage_delta": -0.011905,
+      "publication_churn": 0.198051,
+      "retained_records": 2304,
+      "retention_rate": 0.884793,
+      "source_id": "construction_inspections",
+      "union_size": 2873,
+      "unique_changed_identities": 675
+    },
+    {
+      "absolute_delta": -10,
+      "after_count": 273,
+      "alert_level": "review",
+      "alert_reasons": [
+        "high_publication_churn"
+      ],
+      "before_count": 283,
+      "changed_identity_rate": 0.472303,
+      "disappearance_rate": 0.24735,
+      "disappeared_records": 70,
+      "field_change_row_count": 32,
+      "new_records": 60,
+      "percentage_delta": -0.035336,
+      "publication_churn": 0.379009,
+      "retained_records": 213,
+      "retention_rate": 0.75265,
+      "source_id": "development_coordination",
+      "union_size": 343,
+      "unique_changed_identities": 162
+    },
+    {
+      "absolute_delta": -10,
+      "after_count": 113,
+      "alert_level": "review",
+      "alert_reasons": [
+        "high_publication_churn",
+        "mass_field_refresh"
+      ],
+      "before_count": 123,
+      "changed_identity_rate": 1.0,
+      "disappearance_rate": 0.227642,
+      "disappeared_records": 28,
+      "field_change_row_count": 102,
+      "new_records": 18,
+      "percentage_delta": -0.081301,
+      "publication_churn": 0.326241,
+      "retained_records": 95,
+      "retention_rate": 0.772358,
+      "source_id": "historic_preservation",
+      "union_size": 141,
+      "unique_changed_identities": 141
+    },
+    {
+      "absolute_delta": 3,
+      "after_count": 1041,
+      "alert_level": "review",
+      "alert_reasons": [
+        "mass_field_refresh"
+      ],
+      "before_count": 1038,
+      "changed_identity_rate": 1.0,
+      "disappearance_rate": 0.05106,
+      "disappeared_records": 53,
+      "field_change_row_count": 1019,
+      "new_records": 56,
+      "percentage_delta": 0.00289,
+      "publication_churn": 0.099634,
+      "retained_records": 985,
+      "retention_rate": 0.94894,
+      "source_id": "single_family_permits",
+      "union_size": 1094,
+      "unique_changed_identities": 1094
+    }
+  ],
+  "status_transitions": [
+    {
+      "new_value": "90% Design Completion",
+      "old_value": "30% Design Completion",
+      "source_id": "capital_improvements",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "90% Design Completion",
+      "old_value": "60% Design Completion",
+      "source_id": "capital_improvements",
+      "unique_record_count": 2
+    },
+    {
+      "new_value": "Closeout",
+      "old_value": "Construction in Progress",
+      "source_id": "capital_improvements",
+      "unique_record_count": 4
+    },
+    {
+      "new_value": "Consultant/Contractor Selection Process",
+      "old_value": "Construction in Progress",
+      "source_id": "capital_improvements",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Cancelled",
+      "old_value": "Consultant/Contractor Selection Process",
+      "source_id": "capital_improvements",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Construction in Progress",
+      "old_value": "Final Contract Review & Approval",
+      "source_id": "capital_improvements",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "90% Design Completion",
+      "old_value": "(blank)",
+      "source_id": "capital_locations_line",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "90% Design Completion",
+      "old_value": "30% Design Completion",
+      "source_id": "capital_locations_line",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "90% Design Completion",
+      "old_value": "60% Design Completion",
+      "source_id": "capital_locations_line",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Closeout",
+      "old_value": "Construction in Progress",
+      "source_id": "capital_locations_line",
+      "unique_record_count": 3
+    },
+    {
+      "new_value": "Closeout",
+      "old_value": "Construction In Progress",
+      "source_id": "capital_locations_point",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Revision",
+      "old_value": "Issued",
+      "source_id": "construction_inspections",
+      "unique_record_count": 64
+    },
+    {
+      "new_value": "Issued",
+      "old_value": "Revision",
+      "source_id": "construction_inspections",
+      "unique_record_count": 20
+    },
+    {
+      "new_value": "In Process",
+      "old_value": "Awaiting Client Reply",
+      "source_id": "development_coordination",
+      "unique_record_count": 13
+    },
+    {
+      "new_value": "Open",
+      "old_value": "Awaiting Client Reply",
+      "source_id": "development_coordination",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Awaiting Client Reply",
+      "old_value": "In Process",
+      "source_id": "development_coordination",
+      "unique_record_count": 9
+    },
+    {
+      "new_value": "Awaiting Client Reply",
+      "old_value": "Open",
+      "source_id": "development_coordination",
+      "unique_record_count": 3
+    },
+    {
+      "new_value": "In Process",
+      "old_value": "Open",
+      "source_id": "development_coordination",
+      "unique_record_count": 6
+    },
+    {
+      "new_value": "In Process",
+      "old_value": "Awaiting Client Reply",
+      "source_id": "historic_preservation",
+      "unique_record_count": 4
+    },
+    {
+      "new_value": "Awaiting Client Reply",
+      "old_value": "In Process",
+      "source_id": "historic_preservation",
+      "unique_record_count": 2
+    },
+    {
+      "new_value": "Awaiting Client Reply",
+      "old_value": "Open",
+      "source_id": "historic_preservation",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Issued | Issued",
+      "old_value": "Issued | Awaiting Client Reply",
+      "source_id": "single_family_permits",
+      "unique_record_count": 1
+    },
+    {
+      "new_value": "Revision | Issued",
+      "old_value": "Issued | Issued",
+      "source_id": "single_family_permits",
+      "unique_record_count": 27
+    },
+    {
+      "new_value": "Issued | Issued",
+      "old_value": "Revision | Issued",
+      "source_id": "single_family_permits",
+      "unique_record_count": 6
+    }
+  ],
+  "trend_eligibility": {
+    "critical_sources": [],
+    "exclusion_reasons": [
+      "noncanonical_interval"
+    ],
+    "usable_for_global_aggregate_trend": false,
+    "usable_for_raw_reporting": true,
+    "usable_for_unflagged_source_trends": true
+  }
+}
