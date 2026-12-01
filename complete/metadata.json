@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "snapshot_date": "2026-11-30",
+  "retrieved_at_utc": "2026-12-01T02:32:48+00:00",
+  "record_count": 4380,
+  "source_counts": {
+    "capital_improvements": 191,
+    "capital_locations_line": 98,
+    "capital_locations_point": 58,
+    "capital_locations_polygon": 33,
+    "construction_inspections": 2573,
+    "development_coordination": 273,
+    "historic_preservation": 113,
+    "single_family_permits": 1041
+  },
+  "source_count": 8,
+  "source_records_content_sha256": "b5ee5e1b1e56a422b6c141c4cd05dbea2db270dac824aa9e47513566372d3344",
+  "source_state_sha256": "15b8c1280947652c9ccc87f1eca1b0894e5de26435ed29bbad431b85dcf7818e",
+  "identity_rule": "source plus native ID; duplicate native identities are disambiguated by GlobalID then OBJECTID",
+  "scope_note": "All records in this compact archive came from the eight configured City layers; geometry is retained in the release raw files, not duplicated here.",
+  "source_records_gzip_sha256": "14fdc72f3c58683540d8dbfb7ec69d43b694df645138ae9832e7fda9b794dc2c",
+  "audit_status": "inventory_reconciled",
+  "collection_integrity_passed": true,
+  "collection_receipt": "collection_receipt.json",
+  "first_source_retrieved_at_utc": "2026-12-01T02:32:22+00:00"
+}
