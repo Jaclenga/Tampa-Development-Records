@@ -4,12 +4,28 @@ import re
 import tempfile
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from scripts import check_repository_privacy as privacy
 from scripts import collect_and_freeze_month_end as month_end
 
 
 class RepositoryPrivacyTests(unittest.TestCase):
+    def test_hosted_runner_account_is_not_private_but_paths_still_are(self):
+        with patch.object(privacy.Path, "home", return_value=Path("/" + "home/runner")), \
+                patch.dict(privacy.os.environ, {"GITHUB_ACTIONS": "true"}), \
+                patch.object(privacy, "private_emails", return_value=set()):
+            patterns = privacy.forbidden_patterns()
+        self.assertFalse(any(pattern.search("test runner") for _, pattern in patterns))
+        self.assertTrue(any(pattern.search("/" + "home/runner/private") for _, pattern in patterns))
+
+    def test_workstation_account_remains_private_in_actions(self):
+        with patch.object(privacy.Path, "home", return_value=Path("/" + "home/private-user")), \
+                patch.dict(privacy.os.environ, {"GITHUB_ACTIONS": "true"}), \
+                patch.object(privacy, "private_emails", return_value=set()):
+            patterns = privacy.forbidden_patterns()
+        self.assertTrue(any(pattern.search("private-user") for _, pattern in patterns))
+
     def test_scanner_decompresses_published_gzip(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

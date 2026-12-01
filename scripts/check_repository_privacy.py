@@ -80,7 +80,9 @@ def forbidden_patterns() -> list[tuple[str, re.Pattern[str]]]:
     for email in sorted(private_emails()):
         patterns.append(("private Git author email", re.compile(re.escape(email), re.IGNORECASE)))
     account_name = Path.home().name.strip()
-    if len(account_name) >= 4:
+    # GitHub's hosted service account is generic, not a workstation identity.
+    hosted_account = os.environ.get("GITHUB_ACTIONS") == "true" and account_name == "runner"
+    if len(account_name) >= 4 and not hosted_account:
         patterns.append((
             "workstation account name",
             re.compile(rf"(?i)(?<![A-Z0-9]){re.escape(account_name)}(?![A-Z0-9])"),
