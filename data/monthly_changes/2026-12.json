@@ -1,0 +1,67 @@
+{
+  "format_version": "1.0.0",
+  "comparison_month": "2026-12",
+  "before_snapshot_date": "2026-11-30",
+  "before_retrieved_at_utc": "2026-12-01T02:32:48+00:00",
+  "after_snapshot_date": "2026-12-31",
+  "after_retrieved_at_utc": "2026-12-31T19:58:53+00:00",
+  "before_record_count": 4380,
+  "after_record_count": 4407,
+  "records_with_any_published_change": 2430,
+  "change_rows": 2513,
+  "change_type_counts": {
+    "description_changed": 17,
+    "new_record": 596,
+    "other_field_changed": 1085,
+    "planned_date_changed": 8,
+    "project_name_changed": 16,
+    "record_disappeared": 569,
+    "status_changed": 222
+  },
+  "semantic_type_counts": {
+    "expected_completion_changed": 6,
+    "permit_issued": 68,
+    "planning_application_added": 74
+  },
+  "source_change_counts": {
+    "capital_improvements": {
+      "other_field_changed": 11,
+      "planned_date_changed": 7,
+      "record_disappeared": 1,
+      "status_changed": 5
+    },
+    "capital_locations_line": {
+      "new_record": 19,
+      "other_field_changed": 2,
+      "planned_date_changed": 1
+    },
+    "construction_inspections": {
+      "description_changed": 17,
+      "new_record": 382,
+      "other_field_changed": 10,
+      "project_name_changed": 16,
+      "record_disappeared": 424,
+      "status_changed": 105
+    },
+    "development_coordination": {
+      "new_record": 74,
+      "other_field_changed": 8,
+      "record_disappeared": 44,
+      "status_changed": 50
+    },
+    "historic_preservation": {
+      "new_record": 27,
+      "other_field_changed": 87,
+      "record_disappeared": 26,
+      "status_changed": 13
+    },
+    "single_family_permits": {
+      "new_record": 94,
+      "other_field_changed": 967,
+      "record_disappeared": 74,
+      "status_changed": 49
+    }
+  },
+  "interpretation": "Changes describe differences between two bounded public-layer snapshots, not all Tampa development or confirmed real-world outcomes.",
+  "comparison_id": "2026-12"
+}

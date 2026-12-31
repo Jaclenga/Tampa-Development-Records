@@ -1,0 +1,16 @@
+transition_type,source_id,old_value,new_value,unique_record_count
+status,capital_improvements,60% Design Completion,90% Design Completion,1
+status,capital_improvements,Consultant/Contractor Selection Process,Selection Approval,2
+status,capital_improvements,Project Startup,Consultant/Contractor Selection Process,2
+status,construction_inspections,Issued,Revision,86
+status,construction_inspections,Revision,Issued,19
+status,development_coordination,Awaiting Client Reply,In Process,32
+status,development_coordination,In Process,Awaiting Client Reply,9
+status,development_coordination,Open,Awaiting Client Reply,1
+status,development_coordination,Open,In Process,8
+status,historic_preservation,Awaiting Client Reply,In Process,3
+status,historic_preservation,In Process,Awaiting Client Reply,6
+status,historic_preservation,Open,Awaiting Client Reply,2
+status,historic_preservation,Open,In Process,2
+status,single_family_permits,Issued | Issued,Revision | Issued,40
+status,single_family_permits,Revision | Issued,Issued | Issued,9

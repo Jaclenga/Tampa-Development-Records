@@ -3,10 +3,10 @@
   "extract_type": "planned_events",
   "dataset_start_date": "2020-01-01",
   "records_excluded_before_dataset_start": 0,
-  "record_count": 145,
+  "record_count": 139,
   "first_event_month": "2026-11",
   "last_event_month": "2030-01",
-  "month_count": 16,
+  "month_count": 17,
   "months": [
     {
       "event_month": "2026-11",
@@ -22,28 +22,26 @@
     },
     {
       "event_month": "2026-12",
-      "record_count": 12,
+      "record_count": 5,
       "source_counts": {
-        "capital_improvements": 8,
-        "capital_locations_line": 3,
-        "capital_locations_polygon": 1
+        "capital_improvements": 5
       },
       "event_date_type_counts": {
-        "capital_planned_start": 12
+        "capital_planned_start": 5
       },
       "path": "data/planned_events/2026-12.csv"
     },
     {
       "event_month": "2027-01",
-      "record_count": 27,
+      "record_count": 28,
       "source_counts": {
-        "capital_improvements": 16,
+        "capital_improvements": 17,
         "capital_locations_line": 8,
         "capital_locations_point": 2,
         "capital_locations_polygon": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 27
+        "capital_planned_start": 28
       },
       "path": "data/planned_events/2027-01.csv"
     },
@@ -61,14 +59,14 @@
     },
     {
       "event_month": "2027-03",
-      "record_count": 26,
+      "record_count": 25,
       "source_counts": {
-        "capital_improvements": 17,
+        "capital_improvements": 16,
         "capital_locations_line": 8,
         "capital_locations_polygon": 1
       },
       "event_date_type_counts": {
-        "capital_planned_start": 26
+        "capital_planned_start": 25
       },
       "path": "data/planned_events/2027-03.csv"
     },
@@ -107,6 +105,17 @@
         "capital_planned_start": 5
       },
       "path": "data/planned_events/2027-07.csv"
+    },
+    {
+      "event_month": "2027-08",
+      "record_count": 1,
+      "source_counts": {
+        "capital_improvements": 1
+      },
+      "event_date_type_counts": {
+        "capital_planned_start": 1
+      },
+      "path": "data/planned_events/2027-08.csv"
     },
     {
       "event_month": "2027-09",

@@ -1,0 +1,9 @@
+source_id,before_count,after_count,absolute_delta,percentage_delta,new_records,disappeared_records,retained_records,union_size,retention_rate,disappearance_rate,publication_churn,unique_changed_identities,changed_identity_rate,field_change_row_count,alert_level,alert_reasons
+capital_improvements,191,190,-1,-0.005236,0,1,190,191,0.994764,0.005236,0.005236,23,0.120419,23,healthy,[]
+capital_locations_line,98,117,19,0.193878,19,0,98,117,1.0,0.0,0.162393,22,0.188034,3,healthy,"[""notable_source_net_change""]"
+capital_locations_point,58,58,0,0.0,0,0,58,58,1.0,0.0,0.0,0,0.0,0,healthy,[]
+capital_locations_polygon,33,33,0,0.0,0,0,33,33,1.0,0.0,0.0,0,0.0,0,healthy,[]
+construction_inspections,2573,2531,-42,-0.016323,382,424,2149,2955,0.835212,0.164788,0.272758,938,0.317428,148,healthy,[]
+development_coordination,273,303,30,0.10989,74,44,229,347,0.838828,0.161172,0.340058,172,0.495677,58,review,"[""high_publication_churn""]"
+historic_preservation,113,114,1,0.00885,27,26,87,140,0.769912,0.230088,0.378571,140,1.0,100,review,"[""high_publication_churn"",""mass_field_refresh""]"
+single_family_permits,1041,1061,20,0.019212,94,74,967,1135,0.928915,0.071085,0.148018,1135,1.0,1016,review,"[""mass_field_refresh""]"

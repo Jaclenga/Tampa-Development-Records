@@ -2,11 +2,11 @@
   "format_version": "2.0.0",
   "extract_type": "monthly_events",
   "dataset_start_date": "2020-01-01",
-  "records_excluded_before_dataset_start": 138,
-  "record_count": 6194,
+  "records_excluded_before_dataset_start": 142,
+  "record_count": 6771,
   "first_event_month": "2020-01",
-  "last_event_month": "2026-11",
-  "month_count": 83,
+  "last_event_month": "2026-12",
+  "month_count": 84,
   "months": [
     {
       "event_month": "2020-01",
@@ -65,12 +65,12 @@
     },
     {
       "event_month": "2020-06",
-      "record_count": 4,
+      "record_count": 5,
       "source_counts": {
-        "construction_inspections": 4
+        "construction_inspections": 5
       },
       "event_date_type_counts": {
-        "permit_record_created": 4
+        "permit_record_created": 5
       },
       "path": "data/monthly_events/2020-06.csv"
     },
@@ -146,14 +146,14 @@
     },
     {
       "event_month": "2021-01",
-      "record_count": 22,
+      "record_count": 24,
       "source_counts": {
         "capital_locations_line": 4,
-        "construction_inspections": 15,
+        "construction_inspections": 17,
         "development_coordination": 3
       },
       "event_date_type_counts": {
-        "permit_record_created": 15,
+        "permit_record_created": 17,
         "planning_application_created": 3,
         "source_record_created": 4
       },
@@ -311,33 +311,33 @@
     },
     {
       "event_month": "2021-12",
-      "record_count": 20,
+      "record_count": 19,
       "source_counts": {
-        "capital_improvements": 10,
+        "capital_improvements": 9,
         "construction_inspections": 9,
         "single_family_permits": 1
       },
       "event_date_type_counts": {
         "permit_issued": 1,
         "permit_record_created": 9,
-        "source_record_created": 10
+        "source_record_created": 9
       },
       "path": "data/monthly_events/2021-12.csv"
     },
     {
       "event_month": "2022-01",
-      "record_count": 61,
+      "record_count": 71,
       "source_counts": {
         "capital_improvements": 2,
         "capital_locations_point": 2,
-        "construction_inspections": 55,
+        "construction_inspections": 65,
         "development_coordination": 1,
         "single_family_permits": 1
       },
       "event_date_type_counts": {
         "capital_planned_start": 2,
         "permit_issued": 1,
-        "permit_record_created": 55,
+        "permit_record_created": 65,
         "planning_application_created": 1,
         "source_record_created": 2
       },
@@ -358,14 +358,14 @@
     },
     {
       "event_month": "2022-03",
-      "record_count": 27,
+      "record_count": 31,
       "source_counts": {
-        "construction_inspections": 26,
+        "construction_inspections": 30,
         "single_family_permits": 1
       },
       "event_date_type_counts": {
         "permit_issued": 1,
-        "permit_record_created": 26
+        "permit_record_created": 30
       },
       "path": "data/monthly_events/2022-03.csv"
     },
@@ -435,14 +435,14 @@
     },
     {
       "event_month": "2022-08",
-      "record_count": 9,
+      "record_count": 10,
       "source_counts": {
         "capital_improvements": 2,
         "capital_locations_polygon": 4,
-        "construction_inspections": 3
+        "construction_inspections": 4
       },
       "event_date_type_counts": {
-        "permit_record_created": 3,
+        "permit_record_created": 4,
         "source_record_created": 6
       },
       "path": "data/monthly_events/2022-08.csv"
@@ -482,15 +482,15 @@
     },
     {
       "event_month": "2022-11",
-      "record_count": 7,
+      "record_count": 8,
       "source_counts": {
         "capital_improvements": 2,
         "capital_locations_polygon": 1,
-        "construction_inspections": 4
+        "construction_inspections": 5
       },
       "event_date_type_counts": {
         "capital_planned_start": 3,
-        "permit_record_created": 4
+        "permit_record_created": 5
       },
       "path": "data/monthly_events/2022-11.csv"
     },
@@ -527,14 +527,14 @@
     },
     {
       "event_month": "2023-02",
-      "record_count": 28,
+      "record_count": 32,
       "source_counts": {
-        "construction_inspections": 25,
+        "construction_inspections": 29,
         "single_family_permits": 3
       },
       "event_date_type_counts": {
         "permit_issued": 3,
-        "permit_record_created": 25
+        "permit_record_created": 29
       },
       "path": "data/monthly_events/2023-02.csv"
     },
@@ -576,27 +576,27 @@
     },
     {
       "event_month": "2023-05",
-      "record_count": 9,
+      "record_count": 10,
       "source_counts": {
-        "construction_inspections": 7,
+        "construction_inspections": 8,
         "single_family_permits": 2
       },
       "event_date_type_counts": {
         "permit_issued": 2,
-        "permit_record_created": 7
+        "permit_record_created": 8
       },
       "path": "data/monthly_events/2023-05.csv"
     },
     {
       "event_month": "2023-06",
-      "record_count": 10,
+      "record_count": 11,
       "source_counts": {
         "capital_improvements": 2,
-        "construction_inspections": 8
+        "construction_inspections": 9
       },
       "event_date_type_counts": {
         "capital_planned_start": 2,
-        "permit_record_created": 8
+        "permit_record_created": 9
       },
       "path": "data/monthly_events/2023-06.csv"
     },
@@ -634,17 +634,17 @@
     },
     {
       "event_month": "2023-09",
-      "record_count": 19,
+      "record_count": 21,
       "source_counts": {
         "capital_improvements": 2,
         "capital_locations_line": 2,
-        "construction_inspections": 12,
+        "construction_inspections": 14,
         "single_family_permits": 3
       },
       "event_date_type_counts": {
         "capital_planned_start": 4,
         "permit_issued": 3,
-        "permit_record_created": 12
+        "permit_record_created": 14
       },
       "path": "data/monthly_events/2023-09.csv"
     },
@@ -680,32 +680,32 @@
     },
     {
       "event_month": "2023-12",
-      "record_count": 58,
+      "record_count": 62,
       "source_counts": {
         "capital_improvements": 2,
         "capital_locations_line": 1,
-        "construction_inspections": 51,
+        "construction_inspections": 55,
         "single_family_permits": 4
       },
       "event_date_type_counts": {
         "capital_planned_start": 3,
         "permit_issued": 4,
-        "permit_record_created": 51
+        "permit_record_created": 55
       },
       "path": "data/monthly_events/2023-12.csv"
     },
     {
       "event_month": "2024-01",
-      "record_count": 20,
+      "record_count": 21,
       "source_counts": {
         "capital_improvements": 4,
-        "construction_inspections": 15,
+        "construction_inspections": 16,
         "single_family_permits": 1
       },
       "event_date_type_counts": {
         "capital_planned_start": 2,
         "permit_issued": 1,
-        "permit_record_created": 15,
+        "permit_record_created": 16,
         "source_record_created": 2
       },
       "path": "data/monthly_events/2024-01.csv"
@@ -725,18 +725,18 @@
     },
     {
       "event_month": "2024-03",
-      "record_count": 29,
+      "record_count": 30,
       "source_counts": {
         "capital_improvements": 8,
         "capital_locations_point": 1,
         "capital_locations_polygon": 1,
-        "construction_inspections": 17,
+        "construction_inspections": 18,
         "single_family_permits": 2
       },
       "event_date_type_counts": {
         "capital_planned_start": 4,
         "permit_issued": 2,
-        "permit_record_created": 17,
+        "permit_record_created": 18,
         "source_record_created": 6
       },
       "path": "data/monthly_events/2024-03.csv"
@@ -790,18 +790,19 @@
     },
     {
       "event_month": "2024-07",
-      "record_count": 36,
+      "record_count": 40,
       "source_counts": {
         "capital_improvements": 2,
+        "capital_locations_line": 2,
         "capital_locations_point": 1,
         "capital_locations_polygon": 2,
-        "construction_inspections": 30,
+        "construction_inspections": 32,
         "single_family_permits": 1
       },
       "event_date_type_counts": {
         "permit_issued": 1,
-        "permit_record_created": 30,
-        "source_record_created": 5
+        "permit_record_created": 32,
+        "source_record_created": 7
       },
       "path": "data/monthly_events/2024-07.csv"
     },
@@ -824,14 +825,14 @@
     },
     {
       "event_month": "2024-09",
-      "record_count": 41,
+      "record_count": 43,
       "source_counts": {
-        "construction_inspections": 30,
+        "construction_inspections": 32,
         "single_family_permits": 11
       },
       "event_date_type_counts": {
         "permit_issued": 11,
-        "permit_record_created": 30
+        "permit_record_created": 32
       },
       "path": "data/monthly_events/2024-09.csv"
     },
@@ -854,43 +855,43 @@
     },
     {
       "event_month": "2024-11",
-      "record_count": 57,
+      "record_count": 58,
       "source_counts": {
         "capital_improvements": 4,
         "capital_locations_line": 1,
         "capital_locations_point": 2,
         "capital_locations_polygon": 1,
-        "construction_inspections": 43,
+        "construction_inspections": 44,
         "single_family_permits": 6
       },
       "event_date_type_counts": {
         "capital_planned_start": 8,
         "permit_issued": 6,
-        "permit_record_created": 43
+        "permit_record_created": 44
       },
       "path": "data/monthly_events/2024-11.csv"
     },
     {
       "event_month": "2024-12",
-      "record_count": 70,
+      "record_count": 73,
       "source_counts": {
-        "construction_inspections": 54,
+        "construction_inspections": 57,
         "development_coordination": 2,
         "single_family_permits": 14
       },
       "event_date_type_counts": {
         "permit_issued": 14,
-        "permit_record_created": 54,
+        "permit_record_created": 57,
         "planning_application_created": 2
       },
       "path": "data/monthly_events/2024-12.csv"
     },
     {
       "event_month": "2025-01",
-      "record_count": 45,
+      "record_count": 46,
       "source_counts": {
         "capital_improvements": 17,
-        "capital_locations_line": 2,
+        "capital_locations_line": 3,
         "capital_locations_point": 3,
         "capital_locations_polygon": 2,
         "construction_inspections": 15,
@@ -900,33 +901,33 @@
         "capital_planned_start": 15,
         "permit_issued": 6,
         "permit_record_created": 15,
-        "source_record_created": 9
+        "source_record_created": 10
       },
       "path": "data/monthly_events/2025-01.csv"
     },
     {
       "event_month": "2025-02",
-      "record_count": 30,
+      "record_count": 31,
       "source_counts": {
         "capital_improvements": 6,
         "capital_locations_line": 1,
         "capital_locations_point": 1,
-        "construction_inspections": 10,
+        "construction_inspections": 11,
         "single_family_permits": 12
       },
       "event_date_type_counts": {
         "capital_planned_start": 8,
         "permit_issued": 12,
-        "permit_record_created": 10
+        "permit_record_created": 11
       },
       "path": "data/monthly_events/2025-02.csv"
     },
     {
       "event_month": "2025-03",
-      "record_count": 60,
+      "record_count": 61,
       "source_counts": {
         "capital_improvements": 12,
-        "capital_locations_line": 3,
+        "capital_locations_line": 4,
         "capital_locations_point": 3,
         "construction_inspections": 35,
         "development_coordination": 1,
@@ -937,25 +938,25 @@
         "permit_issued": 6,
         "permit_record_created": 35,
         "planning_application_created": 1,
-        "source_record_created": 6
+        "source_record_created": 7
       },
       "path": "data/monthly_events/2025-03.csv"
     },
     {
       "event_month": "2025-04",
-      "record_count": 92,
+      "record_count": 93,
       "source_counts": {
         "capital_improvements": 8,
         "capital_locations_line": 2,
         "capital_locations_polygon": 1,
         "construction_inspections": 69,
         "development_coordination": 2,
-        "single_family_permits": 10
+        "single_family_permits": 11
       },
       "event_date_type_counts": {
         "capital_actual_start": 1,
         "capital_planned_start": 10,
-        "permit_issued": 10,
+        "permit_issued": 11,
         "permit_record_created": 69,
         "planning_application_created": 2
       },
@@ -963,35 +964,35 @@
     },
     {
       "event_month": "2025-05",
-      "record_count": 97,
+      "record_count": 100,
       "source_counts": {
         "capital_improvements": 6,
         "capital_locations_line": 1,
         "capital_locations_point": 1,
-        "construction_inspections": 66,
+        "construction_inspections": 69,
         "single_family_permits": 23
       },
       "event_date_type_counts": {
         "capital_planned_start": 8,
         "permit_issued": 23,
-        "permit_record_created": 66
+        "permit_record_created": 69
       },
       "path": "data/monthly_events/2025-05.csv"
     },
     {
       "event_month": "2025-06",
-      "record_count": 107,
+      "record_count": 108,
       "source_counts": {
         "capital_improvements": 8,
         "capital_locations_line": 3,
         "capital_locations_point": 1,
-        "construction_inspections": 69,
+        "construction_inspections": 70,
         "single_family_permits": 26
       },
       "event_date_type_counts": {
         "capital_planned_start": 6,
         "permit_issued": 26,
-        "permit_record_created": 69,
+        "permit_record_created": 70,
         "source_record_created": 6
       },
       "path": "data/monthly_events/2025-06.csv"
@@ -1016,19 +1017,19 @@
     },
     {
       "event_month": "2025-08",
-      "record_count": 172,
+      "record_count": 174,
       "source_counts": {
         "capital_improvements": 8,
         "capital_locations_point": 2,
         "capital_locations_polygon": 1,
-        "construction_inspections": 118,
+        "construction_inspections": 120,
         "development_coordination": 2,
         "single_family_permits": 41
       },
       "event_date_type_counts": {
         "capital_planned_start": 9,
         "permit_issued": 41,
-        "permit_record_created": 118,
+        "permit_record_created": 120,
         "planning_application_created": 2,
         "source_record_created": 2
       },
@@ -1036,112 +1037,111 @@
     },
     {
       "event_month": "2025-09",
-      "record_count": 166,
+      "record_count": 169,
       "source_counts": {
         "capital_improvements": 5,
-        "capital_locations_line": 1,
+        "capital_locations_line": 3,
         "capital_locations_point": 1,
         "construction_inspections": 116,
         "development_coordination": 1,
-        "single_family_permits": 42
+        "single_family_permits": 43
       },
       "event_date_type_counts": {
         "capital_planned_start": 7,
-        "permit_issued": 42,
+        "permit_issued": 43,
         "permit_record_created": 116,
-        "planning_application_created": 1
+        "planning_application_created": 1,
+        "source_record_created": 2
       },
       "path": "data/monthly_events/2025-09.csv"
     },
     {
       "event_month": "2025-10",
-      "record_count": 194,
+      "record_count": 197,
       "source_counts": {
         "capital_improvements": 16,
         "capital_locations_line": 1,
         "capital_locations_point": 1,
         "capital_locations_polygon": 3,
-        "construction_inspections": 116,
+        "construction_inspections": 118,
         "development_coordination": 4,
-        "single_family_permits": 53
+        "single_family_permits": 54
       },
       "event_date_type_counts": {
         "capital_planned_start": 21,
-        "permit_issued": 53,
-        "permit_record_created": 116,
+        "permit_issued": 54,
+        "permit_record_created": 118,
         "planning_application_created": 4
       },
       "path": "data/monthly_events/2025-10.csv"
     },
     {
       "event_month": "2025-11",
-      "record_count": 248,
+      "record_count": 251,
       "source_counts": {
-        "capital_improvements": 2,
-        "capital_locations_line": 1,
-        "construction_inspections": 188,
+        "capital_improvements": 1,
+        "construction_inspections": 193,
         "development_coordination": 6,
         "single_family_permits": 51
       },
       "event_date_type_counts": {
-        "capital_actual_start": 1,
-        "capital_planned_start": 2,
+        "capital_planned_start": 1,
         "permit_issued": 51,
-        "permit_record_created": 188,
+        "permit_record_created": 193,
         "planning_application_created": 6
       },
       "path": "data/monthly_events/2025-11.csv"
     },
     {
       "event_month": "2025-12",
-      "record_count": 240,
+      "record_count": 247,
       "source_counts": {
         "capital_locations_line": 1,
-        "construction_inspections": 182,
+        "construction_inspections": 189,
         "development_coordination": 9,
         "single_family_permits": 48
       },
       "event_date_type_counts": {
         "capital_planned_start": 1,
         "permit_issued": 48,
-        "permit_record_created": 182,
+        "permit_record_created": 189,
         "planning_application_created": 9
       },
       "path": "data/monthly_events/2025-12.csv"
     },
     {
       "event_month": "2026-01",
-      "record_count": 237,
+      "record_count": 243,
       "source_counts": {
         "capital_improvements": 6,
         "capital_locations_line": 1,
-        "construction_inspections": 163,
+        "construction_inspections": 169,
         "development_coordination": 6,
         "single_family_permits": 61
       },
       "event_date_type_counts": {
         "capital_planned_start": 7,
         "permit_issued": 61,
-        "permit_record_created": 163,
+        "permit_record_created": 169,
         "planning_application_created": 6
       },
       "path": "data/monthly_events/2026-01.csv"
     },
     {
       "event_month": "2026-02",
-      "record_count": 395,
+      "record_count": 440,
       "source_counts": {
         "capital_improvements": 6,
         "capital_locations_line": 1,
         "capital_locations_point": 1,
-        "construction_inspections": 296,
+        "construction_inspections": 341,
         "development_coordination": 14,
         "single_family_permits": 77
       },
       "event_date_type_counts": {
         "capital_planned_start": 5,
         "permit_issued": 77,
-        "permit_record_created": 296,
+        "permit_record_created": 341,
         "planning_application_created": 14,
         "source_record_created": 3
       },
@@ -1149,19 +1149,19 @@
     },
     {
       "event_month": "2026-03",
-      "record_count": 342,
+      "record_count": 355,
       "source_counts": {
         "capital_improvements": 22,
         "capital_locations_line": 1,
         "capital_locations_point": 4,
-        "construction_inspections": 226,
+        "construction_inspections": 239,
         "development_coordination": 13,
         "single_family_permits": 76
       },
       "event_date_type_counts": {
         "capital_planned_start": 14,
         "permit_issued": 76,
-        "permit_record_created": 226,
+        "permit_record_created": 239,
         "planning_application_created": 13,
         "source_record_created": 13
       },
@@ -1169,39 +1169,39 @@
     },
     {
       "event_month": "2026-04",
-      "record_count": 329,
+      "record_count": 339,
       "source_counts": {
         "capital_improvements": 12,
-        "capital_locations_line": 17,
+        "capital_locations_line": 16,
         "capital_locations_point": 1,
-        "construction_inspections": 189,
+        "construction_inspections": 200,
         "development_coordination": 27,
         "single_family_permits": 83
       },
       "event_date_type_counts": {
         "capital_planned_start": 16,
         "permit_issued": 83,
-        "permit_record_created": 189,
+        "permit_record_created": 200,
         "planning_application_created": 27,
-        "source_record_created": 14
+        "source_record_created": 13
       },
       "path": "data/monthly_events/2026-04.csv"
     },
     {
       "event_month": "2026-05",
-      "record_count": 340,
+      "record_count": 348,
       "source_counts": {
         "capital_improvements": 26,
         "capital_locations_line": 1,
         "capital_locations_point": 1,
-        "construction_inspections": 221,
+        "construction_inspections": 229,
         "development_coordination": 26,
         "single_family_permits": 65
       },
       "event_date_type_counts": {
         "capital_planned_start": 3,
         "permit_issued": 65,
-        "permit_record_created": 221,
+        "permit_record_created": 229,
         "planning_application_created": 26,
         "source_record_created": 25
       },
@@ -1209,36 +1209,37 @@
     },
     {
       "event_month": "2026-06",
-      "record_count": 328,
+      "record_count": 357,
       "source_counts": {
         "capital_improvements": 5,
-        "capital_locations_line": 1,
-        "construction_inspections": 200,
+        "capital_locations_line": 12,
+        "construction_inspections": 218,
         "development_coordination": 41,
         "single_family_permits": 81
       },
       "event_date_type_counts": {
         "capital_planned_start": 6,
         "permit_issued": 81,
-        "permit_record_created": 200,
-        "planning_application_created": 41
+        "permit_record_created": 218,
+        "planning_application_created": 41,
+        "source_record_created": 11
       },
       "path": "data/monthly_events/2026-06.csv"
     },
     {
       "event_month": "2026-07",
-      "record_count": 326,
+      "record_count": 350,
       "source_counts": {
-        "capital_improvements": 4,
-        "capital_locations_line": 1,
-        "construction_inspections": 180,
+        "capital_improvements": 5,
+        "capital_locations_line": 3,
+        "construction_inspections": 201,
         "development_coordination": 59,
         "single_family_permits": 82
       },
       "event_date_type_counts": {
-        "capital_planned_start": 3,
+        "capital_planned_start": 6,
         "permit_issued": 82,
-        "permit_record_created": 180,
+        "permit_record_created": 201,
         "planning_application_created": 59,
         "source_record_created": 2
       },
@@ -1246,12 +1247,12 @@
     },
     {
       "event_month": "2026-08",
-      "record_count": 288,
+      "record_count": 317,
       "source_counts": {
         "capital_improvements": 10,
         "capital_locations_line": 3,
         "capital_locations_point": 1,
-        "construction_inspections": 126,
+        "construction_inspections": 155,
         "development_coordination": 70,
         "historic_preservation": 13,
         "single_family_permits": 65
@@ -1259,7 +1260,7 @@
       "event_date_type_counts": {
         "capital_planned_start": 12,
         "permit_issued": 65,
-        "permit_record_created": 126,
+        "permit_record_created": 155,
         "planning_application_created": 70,
         "preservation_application_created": 13,
         "source_record_created": 2
@@ -1268,19 +1269,20 @@
     },
     {
       "event_month": "2026-09",
-      "record_count": 344,
+      "record_count": 399,
       "source_counts": {
-        "capital_improvements": 17,
-        "capital_locations_line": 1,
-        "construction_inspections": 77,
+        "capital_improvements": 18,
+        "capital_locations_line": 2,
+        "construction_inspections": 130,
         "development_coordination": 77,
         "historic_preservation": 80,
         "single_family_permits": 92
       },
       "event_date_type_counts": {
-        "capital_planned_start": 10,
+        "capital_actual_start": 1,
+        "capital_planned_start": 11,
         "permit_issued": 92,
-        "permit_record_created": 77,
+        "permit_record_created": 130,
         "planning_application_created": 77,
         "preservation_application_created": 80,
         "source_record_created": 8
@@ -1289,13 +1291,13 @@
     },
     {
       "event_month": "2026-10",
-      "record_count": 261,
+      "record_count": 306,
       "source_counts": {
         "capital_improvements": 12,
         "capital_locations_line": 2,
         "capital_locations_point": 12,
         "capital_locations_polygon": 2,
-        "construction_inspections": 42,
+        "construction_inspections": 87,
         "development_coordination": 75,
         "historic_preservation": 28,
         "single_family_permits": 88
@@ -1303,7 +1305,7 @@
       "event_date_type_counts": {
         "capital_planned_start": 13,
         "permit_issued": 88,
-        "permit_record_created": 42,
+        "permit_record_created": 87,
         "planning_application_created": 75,
         "preservation_application_created": 28,
         "source_record_created": 15
@@ -1312,26 +1314,47 @@
     },
     {
       "event_month": "2026-11",
-      "record_count": 240,
+      "record_count": 221,
       "source_counts": {
-        "capital_improvements": 5,
-        "capital_locations_line": 1,
+        "capital_improvements": 4,
+        "capital_locations_line": 2,
         "capital_locations_point": 1,
         "capital_locations_polygon": 3,
-        "construction_inspections": 6,
-        "development_coordination": 57,
-        "historic_preservation": 113,
-        "single_family_permits": 54
+        "construction_inspections": 41,
+        "development_coordination": 69,
+        "historic_preservation": 26,
+        "single_family_permits": 75
       },
       "event_date_type_counts": {
         "capital_planned_start": 9,
-        "permit_issued": 54,
-        "permit_record_created": 6,
-        "planning_application_created": 57,
-        "preservation_application_created": 113,
+        "permit_issued": 75,
+        "permit_record_created": 41,
+        "planning_application_created": 69,
+        "preservation_application_created": 26,
         "source_record_created": 1
       },
       "path": "data/monthly_events/2026-11.csv"
+    },
+    {
+      "event_month": "2026-12",
+      "record_count": 264,
+      "source_counts": {
+        "capital_improvements": 3,
+        "capital_locations_line": 3,
+        "capital_locations_polygon": 1,
+        "construction_inspections": 15,
+        "development_coordination": 62,
+        "historic_preservation": 114,
+        "single_family_permits": 66
+      },
+      "event_date_type_counts": {
+        "capital_planned_start": 7,
+        "permit_issued": 66,
+        "permit_record_created": 15,
+        "planning_application_created": 62,
+        "preservation_application_created": 114
+      },
+      "path": "data/monthly_events/2026-12.csv"
     }
   ],
   "selection_rule": "event_date is on or after 2020-01-01 and on or before the source row's snapshot_date",
